@@ -1,0 +1,10 @@
+/.cache/*
+!/.cache/metadata.json
+!/.cache/published-notes.json
+!/.cache/rosinality-affiliations.json
+!/.cache/rosinality_2026.csv
+/src/papers.md
+/src/notes-draft.md
+__pycache__/
+/.venv/
+/.vscode/

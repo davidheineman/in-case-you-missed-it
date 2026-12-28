@@ -1,0 +1,2906 @@
+{
+  "2102.11972": {
+    "affiliations": [
+      "Google (United States)",
+      "New York University",
+      "University of North Carolina at Chapel Hill",
+      "Westlake University",
+      "Baidu (China)",
+      "University of Chester"
+    ],
+    "source": "https://openalex.org/W3214373999"
+  },
+  "2205.10487": {
+    "affiliations": [
+      "Anthropic"
+    ],
+    "source": "https://arxiv.org/pdf/2205.10487"
+  },
+  "2304.09871": {
+    "affiliations": [
+      "Meta FAIR"
+    ],
+    "source": "https://arxiv.org/pdf/2304.09871"
+  },
+  "2310.07096": {
+    "affiliations": [
+      "MIT-IBM Watson AI Lab",
+      "Mila, University of Montreal"
+    ],
+    "source": "https://arxiv.org/html/2310.07096"
+  },
+  "2405.05254": {
+    "affiliations": [
+      "Microsoft",
+      "Tsinghua University"
+    ],
+    "source": "https://arxiv.org/html/2405.05254"
+  },
+  "2405.16039": {
+    "affiliations": [
+      "Stanford University, Stanford, CA, USA",
+      "Center for Brain Science, Harvard University, Cambridge, MA, USA",
+      "The Swiss AI Lab IDSIA, USI & SUPSI, Lugano, Switzerland"
+    ],
+    "source": "https://arxiv.org/html/2405.16039"
+  },
+  "2407.05872": {
+    "affiliations": [
+      "Google DeepMind (United Kingdom)",
+      "Massachusetts Institute of Technology"
+    ],
+    "source": "https://openalex.org/W4400482212"
+  },
+  "2409.17115": {
+    "affiliations": [
+      "Shanghai Jiao Tong University",
+      "Shanghai Artificial Intelligence Laboratory"
+    ],
+    "source": "https://openalex.org/W4403785094"
+  },
+  "2412.04318": {
+    "affiliations": [
+      "RISE Research Institutes of Sweden",
+      "Google DeepMind (United Kingdom)",
+      "PricewaterhouseCoopers (Sweden)",
+      "Uppsala University"
+    ],
+    "source": "https://openalex.org/W4405095486"
+  },
+  "2504.05118": {
+    "affiliations": [
+      "ByteDance Seed"
+    ],
+    "source": "https://arxiv.org/pdf/2504.05118"
+  },
+  "2505.12082": {
+    "affiliations": [
+      "ByteDance (China)",
+      "Peking University",
+      "University of Hong Kong",
+      "Google (United States)"
+    ],
+    "source": "https://openalex.org/W4416445299"
+  },
+  "2505.13898": {
+    "affiliations": [
+      "Stanford University, Stanford, CA, USA"
+    ],
+    "source": "https://arxiv.org/html/2505.13898"
+  },
+  "2505.20686": {
+    "affiliations": [
+      "Harvard University",
+      "Boston University",
+      "Cornell University",
+      "Princeton University"
+    ],
+    "source": "https://arxiv.org/html/2505.20686"
+  },
+  "2506.02285": {
+    "affiliations": [
+      "FAIR at Meta"
+    ],
+    "source": "https://arxiv.org/html/2506.02285"
+  },
+  "2506.13351": {
+    "affiliations": [
+      "Microsoft (United States)",
+      "University of California, Los Angeles"
+    ],
+    "source": "https://openalex.org/W4415108696"
+  },
+  "2507.01679": {
+    "affiliations": [
+      "University of Edinburgh",
+      "Fudan University",
+      "Alibaba Group (China)",
+      "StepFun AI (China)",
+      "University of Amsterdam"
+    ],
+    "source": "https://openalex.org/W4417183135"
+  },
+  "2507.17634": {
+    "affiliations": [
+      "Ant Group (China)",
+      "Renmin University of China"
+    ],
+    "source": "https://openalex.org/W4414884200"
+  },
+  "2509.07301": {
+    "affiliations": [
+      "Princeton University",
+      "ByteDance (China)"
+    ],
+    "source": "https://openalex.org/W4416065614"
+  },
+  "2509.15207": {
+    "affiliations": [
+      "Shanghai Jiao Tong University",
+      "Renmin University of China",
+      "Microsoft (United States)",
+      "Peking University",
+      "Tsinghua University",
+      "Stanford University",
+      "Shanghai Artificial Intelligence Laboratory",
+      "Toyota Technological Institute at Chicago"
+    ],
+    "source": "https://openalex.org/W4417078000"
+  },
+  "2509.26030": {
+    "affiliations": [
+      "National University of Singapore",
+      "University of Minnesota",
+      "Yale University"
+    ],
+    "source": "https://openalex.org/W4414803876"
+  },
+  "2512.08217": {
+    "affiliations": [
+      "Cohere Labs Community"
+    ],
+    "source": "https://arxiv.org/html/2512.08217"
+  },
+  "2512.23852": {
+    "affiliations": [
+      "Google Research"
+    ],
+    "source": "https://arxiv.org/html/2512.23852"
+  },
+  "2512.23966": {
+    "affiliations": [
+      "Meituan"
+    ],
+    "source": "https://arxiv.org/pdf/2512.23966"
+  },
+  "2512.24265": {
+    "affiliations": [
+      "Shanghai Jiao Tong University",
+      "ByteDance (China)",
+      "The University of Sydney",
+      "Sun Yat-sen University"
+    ],
+    "source": "https://openalex.org/W7117991303"
+  },
+  "2512.24503": {
+    "affiliations": [
+      "Princeton University",
+      "Tsinghua University",
+      "Stanford University",
+      "UC Berkeley",
+      "Virginia Tech"
+    ],
+    "source": "https://openalex.org/W7117974860"
+  },
+  "2512.24618": {
+    "affiliations": [
+      "Youtu-LLM Team"
+    ],
+    "source": "https://arxiv.org/pdf/2512.24618"
+  },
+  "2512.24873": {
+    "affiliations": [
+      "Alibaba Group"
+    ],
+    "source": "https://arxiv.org/pdf/2512.24873"
+  },
+  "2601.00364": {
+    "affiliations": [
+      "Nanyang Technological University",
+      "University College London",
+      "University of Waterloo",
+      "NVIDIA",
+      "National Institute of Informatics"
+    ],
+    "source": "https://arxiv.org/html/2601.00364"
+  },
+  "2601.00671": {
+    "affiliations": [
+      "Sakana AI"
+    ],
+    "source": "https://arxiv.org/pdf/2601.00671"
+  },
+  "2601.01498": {
+    "affiliations": [
+      "City University of Hong Kong",
+      "Ant Group (China)",
+      "Zhejiang University",
+      "Southwest Jiaotong University"
+    ],
+    "source": "https://openalex.org/W7118883807"
+  },
+  "2601.01569": {
+    "affiliations": [
+      "Hong Kong University of Science and Technology",
+      "Hong Kong Baptist University"
+    ],
+    "source": "https://arxiv.org/html/2601.01569"
+  },
+  "2601.02204": {
+    "affiliations": [
+      "ByteDance (China)",
+      "National Tsing Hua University",
+      "Tsinghua University",
+      "Monash University"
+    ],
+    "source": "https://openalex.org/W7118685357"
+  },
+  "2601.04890": {
+    "affiliations": [
+      "Falcon LLM Team"
+    ],
+    "source": "https://arxiv.org/pdf/2601.04890"
+  },
+  "2601.05034": {
+    "affiliations": [
+      "Shanghai Jiao Tong University",
+      "Fudan University",
+      "Shanghai Artificial Intelligence Laboratory"
+    ],
+    "source": "https://openalex.org/W7120221822"
+  },
+  "2601.05049": {
+    "affiliations": [
+      "Fudan University, China",
+      "Shanghai AI Laboratory, China",
+      "Shanghai JiaoTong University, China",
+      "Shanghai AI Laboratory"
+    ],
+    "source": "https://arxiv.org/html/2601.05049"
+  },
+  "2601.10639": {
+    "affiliations": [
+      "Carnegie Mellon University",
+      "Meta (United States)"
+    ],
+    "source": "https://openalex.org/W7124419965"
+  },
+  "2601.10825": {
+    "affiliations": [
+      "Google (United States)",
+      "University of Chicago",
+      "Santa Fe Institute"
+    ],
+    "source": "https://openalex.org/W7124763227"
+  },
+  "2601.14243": {
+    "affiliations": [
+      "Nvidia (United States)",
+      "UC Berkeley",
+      "Stanford University",
+      "Massachusetts Institute of Technology"
+    ],
+    "source": "https://openalex.org/W7125147729"
+  },
+  "2601.14327": {
+    "affiliations": [
+      "YuanLab.ai"
+    ],
+    "source": "https://arxiv.org/pdf/2601.14327"
+  },
+  "2601.14952": {
+    "affiliations": [
+      "Alibaba Group (China)"
+    ],
+    "source": "https://openalex.org/W7125388562"
+  },
+  "2601.15165": {
+    "affiliations": [
+      "Tsinghua University",
+      "Alibaba Group (China)"
+    ],
+    "source": "https://openalex.org/W7125406378"
+  },
+  "2601.16208": {
+    "affiliations": [
+      "New York University"
+    ],
+    "source": "https://openalex.org/W7125500369"
+  },
+  "2601.16443": {
+    "affiliations": [
+      "Stanford University",
+      "Microsoft (United States)",
+      "University of Wisconsin–Madison"
+    ],
+    "source": "https://openalex.org/W7125695819"
+  },
+  "2601.16596": {
+    "affiliations": [
+      "Meituan (China)"
+    ],
+    "source": "https://openalex.org/W7125702130"
+  },
+  "2601.16979": {
+    "affiliations": [
+      "Meta (United States)",
+      "University of Maryland, College Park"
+    ],
+    "source": "https://openalex.org/W7125705394"
+  },
+  "2601.17124": {
+    "affiliations": [
+      "Peking University",
+      "Tencent (China)"
+    ],
+    "source": "https://openalex.org/W7125799550"
+  },
+  "2601.17858": {
+    "affiliations": [
+      "Renmin University of China",
+      "Ant Group (China)"
+    ],
+    "source": "https://openalex.org/W7125859844"
+  },
+  "2601.18089": {
+    "affiliations": [
+      "Nvidia (United States)"
+    ],
+    "source": "https://openalex.org/W7125788182"
+  },
+  "2601.18130": {
+    "affiliations": [
+      "Shanghai Jiao Tong University",
+      "Tencent",
+      "Shanghai AI Laboratory",
+      "Nanyang Technological University"
+    ],
+    "source": "https://arxiv.org/html/2601.18130"
+  },
+  "2601.18150": {
+    "affiliations": [
+      "NVIDIA"
+    ],
+    "source": "https://arxiv.org/pdf/2601.18150"
+  },
+  "2601.18418": {
+    "affiliations": [
+      "Shanghai Jiao Tong University"
+    ],
+    "source": "https://openalex.org/W7125785781"
+  },
+  "2601.18734": {
+    "affiliations": [
+      "Meta FAIR"
+    ],
+    "source": "https://arxiv.org/html/2601.18734"
+  },
+  "2601.18778": {
+    "affiliations": [
+      "Massachusetts Institute of Technology",
+      "New York University"
+    ],
+    "source": "https://openalex.org/W7125826129"
+  },
+  "2601.18779": {
+    "affiliations": [
+      "Carnegie Mellon University"
+    ],
+    "source": "https://arxiv.org/pdf/2601.18779"
+  },
+  "2601.18795": {
+    "affiliations": [
+      "Carnegie Mellon University",
+      "University of Southern California"
+    ],
+    "source": "https://openalex.org/W7125773359"
+  },
+  "2601.19362": {
+    "affiliations": [
+      "National University of Singapore"
+    ],
+    "source": "https://openalex.org/W7125905474"
+  },
+  "2601.19895": {
+    "affiliations": [
+      "ByteDance Seed"
+    ],
+    "source": "https://arxiv.org/pdf/2601.19895"
+  },
+  "2601.19897": {
+    "affiliations": [
+      "MIT",
+      "ETH Zürich"
+    ],
+    "source": "https://arxiv.org/html/2601.19897"
+  },
+  "2601.20802": {
+    "affiliations": [
+      "ETH Zürich",
+      "MIT"
+    ],
+    "source": "https://arxiv.org/html/2601.20802"
+  },
+  "2601.21420": {
+    "affiliations": [
+      "ByteDance (China)"
+    ],
+    "source": "https://openalex.org/W7126178311"
+  },
+  "2601.21459": {
+    "affiliations": [
+      "MiniMax",
+      "Fudan University"
+    ],
+    "source": "https://arxiv.org/html/2601.21459"
+  },
+  "2601.21461": {
+    "affiliations": [
+      "Cornell University"
+    ],
+    "source": "https://openalex.org/W7126253979"
+  },
+  "2601.21571": {
+    "affiliations": [
+      "Anthropic"
+    ],
+    "source": "https://arxiv.org/html/2601.21571"
+  },
+  "2601.22095": {
+    "affiliations": [
+      "Microsoft"
+    ],
+    "source": "https://arxiv.org/html/2601.22095"
+  },
+  "2601.22154": {
+    "affiliations": [
+      "Chinese University of Hong Kong"
+    ],
+    "source": "https://openalex.org/W7166862171"
+  },
+  "2601.22158": {
+    "affiliations": [
+      "Massachusetts Institute of Technology",
+      "Carnegie Mellon University"
+    ],
+    "source": "https://openalex.org/W7126185702"
+  },
+  "2601.22580": {
+    "affiliations": [
+      "Meituan (China)",
+      "Northeastern University"
+    ],
+    "source": "https://openalex.org/W7127119520"
+  },
+  "2601.22966": {
+    "affiliations": [
+      "Qwen Team",
+      "University of Edinburgh",
+      "Stanford University",
+      "Tsinghua UniversityEqual contribution.Corresponding authors"
+    ],
+    "source": "https://arxiv.org/html/2601.22966"
+  },
+  "2601.22975": {
+    "affiliations": [
+      "NVIDIA",
+      "University of Washington",
+      "UC San Diego"
+    ],
+    "source": "https://arxiv.org/html/2601.22975"
+  },
+  "2601.23000": {
+    "affiliations": [
+      "xLeaF Lab, The Hong Kong University of Science and Technology (Guangzhou)"
+    ],
+    "source": "https://arxiv.org/html/2601.23000"
+  },
+  "2601.23261": {
+    "affiliations": [
+      "Computer Science & Engineering, Michigan State University"
+    ],
+    "source": "https://arxiv.org/html/2601.23261"
+  },
+  "2602.00277": {
+    "affiliations": [
+      "Meta (United States)",
+      "The Ohio State University"
+    ],
+    "source": "https://openalex.org/W7127283483"
+  },
+  "2602.00398": {
+    "affiliations": [
+      "Apple (United States)"
+    ],
+    "source": "https://openalex.org/W7127295456"
+  },
+  "2602.00747": {
+    "affiliations": [
+      "Xiaohongshu (Little Red Book) (China)",
+      "The University of Tokyo",
+      "Tsinghua University"
+    ],
+    "source": "https://openalex.org/W7127440646"
+  },
+  "2602.00800": {
+    "affiliations": [
+      "Shanghai Jiao Tong University",
+      "Xiaohongshu (Little Red Book) (China)"
+    ],
+    "source": "https://openalex.org/W7127431414"
+  },
+  "2602.01826": {
+    "affiliations": [
+      "National University of Singapore",
+      "Fudan University",
+      "University of Science and Technology of China"
+    ],
+    "source": "https://openalex.org/W7127418029"
+  },
+  "2602.02039": {
+    "affiliations": [
+      "King's College London",
+      "Tencent (China)",
+      "The Alan Turing Institute"
+    ],
+    "source": "https://openalex.org/W7127314292"
+  },
+  "2602.02361": {
+    "affiliations": [
+      "Alibaba Group (China)",
+      "Zhejiang University"
+    ],
+    "source": "https://openalex.org/W7127313653"
+  },
+  "2602.02400": {
+    "affiliations": [
+      "University of Oxford",
+      "Meta FAIR"
+    ],
+    "source": "https://arxiv.org/html/2602.02400"
+  },
+  "2602.02619": {
+    "affiliations": [
+      "Shanghai Jiao Tong University",
+      "Hong Kong Polytechnic University"
+    ],
+    "source": "https://openalex.org/W7127602024"
+  },
+  "2602.02710": {
+    "affiliations": [
+      "Stanford University",
+      "UC Berkeley",
+      "Carnegie Mellon University"
+    ],
+    "source": "https://arxiv.org/html/2602.02710"
+  },
+  "2602.03075": {
+    "affiliations": [
+      "Shanghai Jiao Tong University",
+      "Tencent (China)"
+    ],
+    "source": "https://openalex.org/W7127569280"
+  },
+  "2602.03560": {
+    "affiliations": [
+      "Xiaomi"
+    ],
+    "source": "https://arxiv.org/pdf/2602.03560"
+  },
+  "2602.03584": {
+    "affiliations": [
+      "Meituan (China)",
+      "Nanjing University",
+      "Zhejiang University"
+    ],
+    "source": "https://openalex.org/W7127575613"
+  },
+  "2602.03702": {
+    "affiliations": [
+      "Harvard University"
+    ],
+    "source": "https://openalex.org/W7127646912"
+  },
+  "2602.03773": {
+    "affiliations": [
+      "Carnegie Mellon University"
+    ],
+    "source": "https://openalex.org/W7127567581"
+  },
+  "2602.04417": {
+    "affiliations": [
+      "University of Toronto"
+    ],
+    "source": "https://arxiv.org/pdf/2602.04417"
+  },
+  "2602.04770": {
+    "affiliations": [
+      "MIT",
+      "Harvard University"
+    ],
+    "source": "Main reading list"
+  },
+  "2602.04774": {
+    "affiliations": [
+      "Harvard University"
+    ],
+    "source": "https://openalex.org/W7127923911"
+  },
+  "2602.04870": {
+    "affiliations": [
+      "Arizona State University"
+    ],
+    "source": "https://openalex.org/W7127906755"
+  },
+  "2602.04879": {
+    "affiliations": [
+      "National University of Singapore"
+    ],
+    "source": "https://openalex.org/W7127989983"
+  },
+  "2602.05085": {
+    "affiliations": [
+      "Tencent (China)"
+    ],
+    "source": "https://openalex.org/W7128025521"
+  },
+  "2602.05494": {
+    "affiliations": [
+      "University of Southampton",
+      "Cohere (Canada)",
+      "King Abdullah University of Science and Technology",
+      "Northwestern University",
+      "University of Liverpool"
+    ],
+    "source": "https://openalex.org/W7128017008"
+  },
+  "2602.05910": {
+    "affiliations": [
+      "Anthropic Fellows Program",
+      "Anthropic",
+      "Thinking Machines Lab"
+    ],
+    "source": "https://arxiv.org/html/2602.05910"
+  },
+  "2602.05970": {
+    "affiliations": [
+      "Massachusetts Institute of Technology",
+      "Harvard University",
+      "Stanford University"
+    ],
+    "source": "https://openalex.org/W7127887711"
+  },
+  "2602.06019": {
+    "affiliations": [
+      "University of Maryland, College Park",
+      "Lawrence Livermore National Laboratory",
+      "Columbia University"
+    ],
+    "source": "https://openalex.org/W7127884920"
+  },
+  "2602.06797": {
+    "affiliations": [
+      "Peking University",
+      "AI for Science Institute"
+    ],
+    "source": "https://openalex.org/W7128392660"
+  },
+  "2602.06932": {
+    "affiliations": [
+      "The University of Sydney",
+      "University of Illinois Urbana-Champaign",
+      "The University of Texas at Austin"
+    ],
+    "source": "https://openalex.org/W7128386444"
+  },
+  "2602.06960": {
+    "affiliations": [
+      "Ant Group (China)",
+      "Zhejiang University",
+      "Peking University"
+    ],
+    "source": "https://openalex.org/W7128371330"
+  },
+  "2602.07145": {
+    "affiliations": [
+      "FAIR, Meta Superintelligence Labs"
+    ],
+    "source": "https://arxiv.org/html/2602.07145"
+  },
+  "2602.07712": {
+    "affiliations": [
+      "Institute of Science and Technology Austria",
+      "Lancaster University",
+      "Red Hat (United States)"
+    ],
+    "source": "https://openalex.org/W7128496784"
+  },
+  "2602.07824": {
+    "affiliations": [
+      "Shanghai Jiao Tong University",
+      "Fairleigh Dickinson University"
+    ],
+    "source": "https://openalex.org/W7128527571"
+  },
+  "2602.10885": {
+    "affiliations": [
+      "National University of Singapore",
+      "ByteDance (China)",
+      "University of Science and Technology of China"
+    ],
+    "source": "https://openalex.org/W7128701972"
+  },
+  "2602.11137": {
+    "affiliations": [
+      "Harvard University"
+    ],
+    "source": "https://arxiv.org/html/2602.11137"
+  },
+  "2602.11149": {
+    "affiliations": [
+      "University of Technology Nuremberg",
+      "NVIDIA"
+    ],
+    "source": "https://arxiv.org/html/2602.11149"
+  },
+  "2602.11217": {
+    "affiliations": [
+      "Google (United States)",
+      "École Polytechnique Fédérale de Lausanne",
+      "Google DeepMind (United Kingdom)"
+    ],
+    "source": "https://openalex.org/W7128817842"
+  },
+  "2602.11549": {
+    "affiliations": [
+      "Shanghai Artificial Intelligence Laboratory",
+      "Shanghai Jiao Tong University"
+    ],
+    "source": "https://openalex.org/W7128778850"
+  },
+  "2602.12108": {
+    "affiliations": [
+      "Tencent (China)",
+      "Chinese University of Hong Kong, Shenzhen",
+      "The Hong Kong University of Science and Technology (Guangzhou)"
+    ],
+    "source": "https://openalex.org/W7128770007"
+  },
+  "2602.12125": {
+    "affiliations": [
+      "Renmin University of China",
+      "Tencent (China)"
+    ],
+    "source": "https://openalex.org/W7128819059"
+  },
+  "2602.12237": {
+    "affiliations": [
+      "Allen Institute for Artificial Intelligence",
+      "Stanford University",
+      "University of Washington"
+    ],
+    "source": "https://openalex.org/W7128793074"
+  },
+  "2602.12275": {
+    "affiliations": [
+      "Microsoft (United States)"
+    ],
+    "source": "https://openalex.org/W7128814765"
+  },
+  "2602.15210": {
+    "affiliations": [
+      "DatologyAI"
+    ],
+    "source": "https://arxiv.org/pdf/2602.15210"
+  },
+  "2602.15322": {
+    "affiliations": [
+      "Northwestern University"
+    ],
+    "source": "https://openalex.org/W7130325503"
+  },
+  "2602.15327": {
+    "affiliations": [
+      "Harvard University",
+      "Stanford University"
+    ],
+    "source": "https://openalex.org/W7130409002"
+  },
+  "2602.16813": {
+    "affiliations": [
+      "Korea Advanced Institute of Science and Technology",
+      "Carnegie Mellon University"
+    ],
+    "source": "https://openalex.org/W7130703811"
+  },
+  "2602.16819": {
+    "affiliations": [
+      "Carnegie Mellon University"
+    ],
+    "source": "https://openalex.org/W7130690209"
+  },
+  "2602.17270": {
+    "affiliations": [
+      "Google DeepMind (United Kingdom)"
+    ],
+    "source": "https://openalex.org/W7130712905"
+  },
+  "2602.17547": {
+    "affiliations": [
+      "National University of Singapore"
+    ],
+    "source": "https://openalex.org/W7130675634"
+  },
+  "2602.19362": {
+    "affiliations": [
+      "Cornell University",
+      "Databricks (United States)",
+      "Harvard University"
+    ],
+    "source": "https://openalex.org/W7131395617"
+  },
+  "2602.19548": {
+    "affiliations": [
+      "University of Washington"
+    ],
+    "source": "https://arxiv.org/html/2602.19548"
+  },
+  "2602.20945": {
+    "affiliations": [
+      "LLM Department, Tencent",
+      "The University of Hong Kong"
+    ],
+    "source": "https://arxiv.org/html/2602.20945"
+  },
+  "2602.21185": {
+    "affiliations": [
+      "École Polytechnique Fédérale de Lausanne",
+      "Microsoft (United States)",
+      "Cornell Tech"
+    ],
+    "source": "https://openalex.org/W7131431151"
+  },
+  "2602.21193": {
+    "affiliations": [
+      "NVIDIA"
+    ],
+    "source": "https://arxiv.org/pdf/2602.21193"
+  },
+  "2602.21196": {
+    "affiliations": [
+      "Together AI"
+    ],
+    "source": "https://arxiv.org/html/2602.21196"
+  },
+  "2602.21371": {
+    "affiliations": [
+      "The University of Texas at Austin",
+      "Massachusetts Institute of Technology",
+      "Harvard University",
+      "UC Berkeley"
+    ],
+    "source": "https://openalex.org/W7131641651"
+  },
+  "2602.22437": {
+    "affiliations": [
+      "ByteDance Seed"
+    ],
+    "source": "https://arxiv.org/pdf/2602.22437"
+  },
+  "2602.22681": {
+    "affiliations": [
+      "Peking University",
+      "Zhejiang Lab, Zhejiang"
+    ],
+    "source": "https://arxiv.org/html/2602.22681"
+  },
+  "2603.03276": {
+    "affiliations": [
+      "NYU"
+    ],
+    "source": "https://arxiv.org/html/2603.03276"
+  },
+  "2603.05369": {
+    "affiliations": [
+      "The Hong Kong University of Science and Technology, Hong Kong, China",
+      "University of Surrey, Guildford, UK",
+      "The University of Hong Kong, Hong Kong, China",
+      "NVIDIA, Santa Clara, US"
+    ],
+    "source": "https://arxiv.org/html/2603.05369"
+  },
+  "2603.07197": {
+    "affiliations": [
+      "Soochow University",
+      "Huawei Technologies (China)",
+      "Tianjin University"
+    ],
+    "source": "https://openalex.org/W7134824536"
+  },
+  "2603.07779": {
+    "affiliations": [
+      "Microsoft (United States)",
+      "University of Cambridge"
+    ],
+    "source": "https://openalex.org/W7134819710"
+  },
+  "2603.08022": {
+    "affiliations": [
+      "Shanghai Qi Zhi Institute",
+      "Tsinghua University"
+    ],
+    "source": "https://openalex.org/W7134816708"
+  },
+  "2603.08660": {
+    "affiliations": [
+      "Tsinghua University",
+      "Shanghai Artificial Intelligence Laboratory",
+      "Xi'an Jiaotong University",
+      "University of Illinois Urbana-Champaign",
+      "Shanghai Jiao Tong University",
+      "Peking University"
+    ],
+    "source": "https://openalex.org/W7134824696"
+  },
+  "2603.10379": {
+    "affiliations": [
+      "The Hong Kong University of Science and Technology (Guangzhou)",
+      "The Hong Kong University of Science and TechnologyAnt Group"
+    ],
+    "source": "https://arxiv.org/html/2603.10379"
+  },
+  "2603.10535": {
+    "affiliations": [
+      "Chinese Academy of Sciences",
+      "Institute of Software",
+      "University of Chinese Academy of Sciences",
+      "Xiaohongshu (Little Red Book) (China)"
+    ],
+    "source": "https://openalex.org/W7135089296"
+  },
+  "2603.10848": {
+    "affiliations": [
+      "Meituan (China)",
+      "Nanjing University"
+    ],
+    "source": "https://openalex.org/W7135011161"
+  },
+  "2603.12151": {
+    "affiliations": [
+      "University of California San Diego",
+      "Mohamed bin Zayed University of Artificial Intelligence",
+      "Carnegie Mellon University"
+    ],
+    "source": "https://openalex.org/W7135187191"
+  },
+  "2603.12246": {
+    "affiliations": [
+      "Meta Superintelligence Labs"
+    ],
+    "source": "https://arxiv.org/html/2603.12246"
+  },
+  "2603.12248": {
+    "affiliations": [
+      "Harvard University",
+      "Mohamed bin Zayed University of Artificial Intelligence",
+      "Microsoft Research New England (United States)"
+    ],
+    "source": "https://openalex.org/W7135207146"
+  },
+  "2603.15389": {
+    "affiliations": [
+      "Max Planck Institute for Intelligent Systems",
+      "Tübingen AI Center",
+      "ELLIS Institute Tübingen",
+      "Emory University",
+      "Zuse Institute Berlin",
+      "Technische Universität Berlin",
+      "ETH Zurich"
+    ],
+    "source": "https://openalex.org/W7137875768"
+  },
+  "2603.15619": {
+    "affiliations": [
+      "Huazhong University of Science and Technology",
+      "ByteDance Seed"
+    ],
+    "source": "https://arxiv.org/pdf/2603.15619"
+  },
+  "2603.16127": {
+    "affiliations": [
+      "Tohoku University"
+    ],
+    "source": "https://openalex.org/W7138853627"
+  },
+  "2603.16177": {
+    "affiliations": [
+      "DatologyAI"
+    ],
+    "source": "https://arxiv.org/pdf/2603.16177"
+  },
+  "2603.17378": {
+    "affiliations": [
+      "Google DeepMind"
+    ],
+    "source": "https://arxiv.org/html/2603.17378"
+  },
+  "2603.18297": {
+    "affiliations": [
+      "Apple",
+      "Google"
+    ],
+    "source": "https://arxiv.org/pdf/2603.18297"
+  },
+  "2603.18534": {
+    "affiliations": [
+      "Stanford University"
+    ],
+    "source": "https://arxiv.org/html/2603.18534"
+  },
+  "2603.18886": {
+    "affiliations": [
+      "Carnegie Mellon University",
+      "University of California, Los Angeles"
+    ],
+    "source": "https://openalex.org/W7139961675"
+  },
+  "2603.21383": {
+    "affiliations": [
+      "NVIDIA",
+      "UC Berkeley"
+    ],
+    "source": "https://arxiv.org/pdf/2603.21383"
+  },
+  "2603.21719": {
+    "affiliations": [
+      "Tencent (China)",
+      "Xi'an Jiaotong University",
+      "Fudan University"
+    ],
+    "source": "https://openalex.org/W7140214364"
+  },
+  "2603.21862": {
+    "affiliations": [
+      "Fudan University",
+      "Xiaohongshu (Little Red Book) (China)"
+    ],
+    "source": "https://openalex.org/W7140195344"
+  },
+  "2603.22283": {
+    "affiliations": [
+      "Massachusetts Institute of Technology",
+      "Adobe"
+    ],
+    "source": "https://arxiv.org/html/2603.22283"
+  },
+  "2603.23355": {
+    "affiliations": [
+      "Nanjing University",
+      "Shenzhen Research Institute of Big Data",
+      "Chinese University of Hong Kong, Shenzhen"
+    ],
+    "source": "https://openalex.org/W7140288136"
+  },
+  "2603.23500": {
+    "affiliations": [
+      "Chinese University of Hong Kong",
+      "ByteDance (China)"
+    ],
+    "source": "https://openalex.org/W7140293087"
+  },
+  "2603.23911": {
+    "affiliations": [
+      "Large Language Model Department, Tencent"
+    ],
+    "source": "https://arxiv.org/html/2603.23911"
+  },
+  "2603.24472": {
+    "affiliations": [
+      "Microsoft"
+    ],
+    "source": "https://arxiv.org/pdf/2603.24472"
+  },
+  "2603.29957": {
+    "affiliations": [
+      "Peking University",
+      "Alibaba Group (China)"
+    ],
+    "source": "https://openalex.org/W7147487148"
+  },
+  "2604.02650": {
+    "affiliations": [
+      "Tencent (China)"
+    ],
+    "source": "https://openalex.org/W7151089626"
+  },
+  "2604.03044": {
+    "affiliations": [
+      "JD.com"
+    ],
+    "source": "https://arxiv.org/pdf/2604.03044"
+  },
+  "2604.03128": {
+    "affiliations": [
+      "Chinese Academy of Sciences",
+      "Institute of Information Engineering",
+      "University of Chinese Academy of Sciences",
+      "Jingdong (China)"
+    ],
+    "source": "https://openalex.org/W7150828934"
+  },
+  "2604.06425": {
+    "affiliations": [
+      "Meta AI"
+    ],
+    "source": "https://arxiv.org/html/2604.06425"
+  },
+  "2604.06829": {
+    "affiliations": [
+      "Georgia Institute of Technology"
+    ],
+    "source": "https://openalex.org/W7152488799"
+  },
+  "2604.07569": {
+    "affiliations": [
+      "Princeton University",
+      "Cohere (Canada)"
+    ],
+    "source": "https://openalex.org/W7153254180"
+  },
+  "2604.08423": {
+    "affiliations": [
+      "Stanford University"
+    ],
+    "source": "https://arxiv.org/html/2604.08423"
+  },
+  "2604.08510": {
+    "affiliations": [
+      "Carnegie Mellon University"
+    ],
+    "source": "https://arxiv.org/html/2604.08510"
+  },
+  "2604.08519": {
+    "affiliations": [
+      "National University of Singapore",
+      "Apple (United States)"
+    ],
+    "source": "https://openalex.org/W7153135527"
+  },
+  "2604.08706": {
+    "affiliations": [
+      "Courant Institute School of Mathematics, Computing, and Data Science",
+      "New York University"
+    ],
+    "source": "https://openalex.org/W7154120085"
+  },
+  "2604.09168": {
+    "affiliations": [
+      "Google DeepMind (United Kingdom)"
+    ],
+    "source": "https://openalex.org/W7154180940"
+  },
+  "2604.09258": {
+    "affiliations": [
+      "ByteDance (China)",
+      "Tsinghua University"
+    ],
+    "source": "https://openalex.org/W7153972914"
+  },
+  "2604.11791": {
+    "affiliations": [
+      "University of Oxford",
+      "Mila – Quebec AI Institute",
+      "Université de Montréal"
+    ],
+    "source": "https://arxiv.org/html/2604.11791"
+  },
+  "2604.12002": {
+    "affiliations": [
+      "Princeton University",
+      "University of Toronto",
+      "Carnegie Mellon University"
+    ],
+    "source": "https://openalex.org/W7154507714"
+  },
+  "2604.12946": {
+    "affiliations": [
+      "UC San Diego",
+      "Together AI"
+    ],
+    "source": "https://arxiv.org/pdf/2604.12946"
+  },
+  "2604.13030": {
+    "affiliations": [
+      "ByteDance (China)"
+    ],
+    "source": "https://openalex.org/W7154483288"
+  },
+  "2604.13977": {
+    "affiliations": [
+      "Hugging Face",
+      "University of Sheffield",
+      "National Institute of Informatics"
+    ],
+    "source": "https://arxiv.org/pdf/2604.13977"
+  },
+  "2604.19295": {
+    "affiliations": [
+      "Alibaba Group (China)",
+      "Shanghai Artificial Intelligence Laboratory",
+      "Tianjin University"
+    ],
+    "source": "https://openalex.org/W7155213256"
+  },
+  "2604.20209": {
+    "affiliations": [
+      "Stanford University"
+    ],
+    "source": "https://arxiv.org/pdf/2604.20209"
+  },
+  "2604.20835": {
+    "affiliations": [
+      "Meta Superintelligence Labs",
+      "MIT"
+    ],
+    "source": "https://arxiv.org/html/2604.20835"
+  },
+  "2604.21106": {
+    "affiliations": [
+      "Technical University of Munich",
+      "Munich Center for Machine Learning",
+      "TUM Klinikum",
+      "Imperial College London",
+      "Hasso Plattner Institute",
+      "University of Potsdam"
+    ],
+    "source": "https://openalex.org/W7155565028"
+  },
+  "2604.21254": {
+    "affiliations": [
+      "Massachusetts Institute of Technology"
+    ],
+    "source": "https://arxiv.org/html/2604.21254"
+  },
+  "2604.21724": {
+    "affiliations": [
+      "Chinese Academy of Sciences",
+      "Institute of Information Engineering",
+      "University of Chinese Academy of Sciences",
+      "Peking University"
+    ],
+    "source": "https://openalex.org/W7155521191"
+  },
+  "2604.22753": {
+    "affiliations": [
+      "Peking University",
+      "Carnegie Mellon University"
+    ],
+    "source": "https://arxiv.org/html/2604.22753"
+  },
+  "2604.22951": {
+    "affiliations": [
+      "Princeton University",
+      "UC Berkeley",
+      "Tsinghua University"
+    ],
+    "source": "https://openalex.org/W7156728537"
+  },
+  "2604.23747": {
+    "affiliations": [
+      "ETH Zurich",
+      "École Polytechnique Fédérale de Lausanne",
+      "Allen Institute for Artificial Intelligence"
+    ],
+    "source": "https://openalex.org/W7157147938"
+  },
+  "2604.24005": {
+    "affiliations": [
+      "Alibaba"
+    ],
+    "source": "https://arxiv.org/pdf/2604.24005"
+  },
+  "2604.24432": {
+    "affiliations": [
+      "Kuaishou"
+    ],
+    "source": "https://arxiv.org/pdf/2604.24432"
+  },
+  "2604.24763": {
+    "affiliations": [
+      "Meta (United States)",
+      "University of Hong Kong",
+      "University of Waterloo"
+    ],
+    "source": "https://openalex.org/W7157347490"
+  },
+  "2604.25872": {
+    "affiliations": [
+      "Princeton University"
+    ],
+    "source": "https://openalex.org/W7158220025"
+  },
+  "2604.26256": {
+    "affiliations": [
+      "Meituan LongCat Team"
+    ],
+    "source": "https://arxiv.org/pdf/2604.26256"
+  },
+  "2604.26326": {
+    "affiliations": [
+      "Purdue University West Lafayette"
+    ],
+    "source": "https://openalex.org/W7158535599"
+  },
+  "2604.27043": {
+    "affiliations": [
+      "Tencent",
+      "Fudan University"
+    ],
+    "source": "https://arxiv.org/pdf/2604.27043"
+  },
+  "2604.27077": {
+    "affiliations": [
+      "Princeton University",
+      "Meta (United States)"
+    ],
+    "source": "https://openalex.org/W7159581508"
+  },
+  "2604.27083": {
+    "affiliations": [
+      "Chinese Academy of Sciences",
+      "Institute of Information Engineering",
+      "University of Chinese Academy of Sciences",
+      "Jingdong (China)"
+    ],
+    "source": "https://openalex.org/W7159686044"
+  },
+  "2605.00809": {
+    "affiliations": [
+      "Beijing Jiaotong University",
+      "ByteDance (China)",
+      "Nanyang Technological University"
+    ],
+    "source": "https://openalex.org/W7160198083"
+  },
+  "2605.01640": {
+    "affiliations": [
+      "Cornell University"
+    ],
+    "source": "https://arxiv.org/html/2605.01640"
+  },
+  "2605.02087": {
+    "affiliations": [
+      "Anthropic Fellows Program",
+      "Anthropic"
+    ],
+    "source": "https://arxiv.org/html/2605.02087"
+  },
+  "2605.02572": {
+    "affiliations": [
+      "Yonsei University"
+    ],
+    "source": "https://openalex.org/W7160309454"
+  },
+  "2605.03677": {
+    "affiliations": [
+      "Zhejiang University",
+      "Tencent (China)"
+    ],
+    "source": "https://openalex.org/W7160438937"
+  },
+  "2605.06067": {
+    "affiliations": [
+      "Nvidia (United States)",
+      "Technion – Israel Institute of Technology"
+    ],
+    "source": "https://openalex.org/W7160629028"
+  },
+  "2605.06216": {
+    "affiliations": [
+      "Apple"
+    ],
+    "source": "https://arxiv.org/pdf/2605.06216"
+  },
+  "2605.06326": {
+    "affiliations": [
+      "Shanghai Artificial Intelligence Laboratory",
+      "Zhejiang University",
+      "Peking University",
+      "University of Science and Technology of China",
+      "Tsinghua University",
+      "Shanghai Jiao Tong University",
+      "Chinese University of Hong Kong"
+    ],
+    "source": "https://openalex.org/W7160650392"
+  },
+  "2605.06638": {
+    "affiliations": [
+      "Purdue University West Lafayette",
+      "University of North Carolina at Chapel Hill",
+      "Georgia Institute of Technology",
+      "University of California San Diego"
+    ],
+    "source": "https://openalex.org/W7160633966"
+  },
+  "2605.06639": {
+    "affiliations": [
+      "Carnegie Mellon University &",
+      "Amazon AGI Labs"
+    ],
+    "source": "https://arxiv.org/html/2605.06639"
+  },
+  "2605.06654": {
+    "affiliations": [
+      "University of Illinois Urbana-Champaign",
+      "Apple (United States)"
+    ],
+    "source": "https://openalex.org/W7160599108"
+  },
+  "2605.06665": {
+    "affiliations": [
+      "Chinese University of Hong Kong",
+      "Huawei Technologies (China)",
+      "University of Hong Kong"
+    ],
+    "source": "https://openalex.org/W7160594587"
+  },
+  "2605.09165": {
+    "affiliations": [
+      "Netflix (United States)"
+    ],
+    "source": "https://openalex.org/W7160930732"
+  },
+  "2605.10129": {
+    "affiliations": [
+      "Fudan University",
+      "Shanghai Artificial Intelligence Laboratory",
+      "Shanghai Innovation Institute"
+    ],
+    "source": "https://openalex.org/W7160951853"
+  },
+  "2605.11181": {
+    "affiliations": [
+      "University of Cambridge",
+      "University of Tübingen",
+      "University of Oxford"
+    ],
+    "source": "https://openalex.org/W7161023354"
+  },
+  "2605.11182": {
+    "affiliations": [
+      "University of Illinois Urbana-Champaign",
+      "Renmin University of China",
+      "Peking University"
+    ],
+    "source": "https://openalex.org/W7161054869"
+  },
+  "2605.11689": {
+    "affiliations": [
+      "University of Washington",
+      "New York University"
+    ],
+    "source": "https://openalex.org/W7160986019"
+  },
+  "2605.11739": {
+    "affiliations": [
+      "University of Science and Technology of China",
+      "Tencent (China)",
+      "The Hong Kong University of Science and Technology (Guangzhou)",
+      "Institute of Information Engineering",
+      "University of Chinese Academy of Sciences",
+      "National University of Singapore"
+    ],
+    "source": "https://openalex.org/W7160993118"
+  },
+  "2605.11978": {
+    "affiliations": [
+      "University of Science and Technology of China",
+      "Alibaba Group (China)",
+      "National University of Singapore"
+    ],
+    "source": "https://openalex.org/W7161031192"
+  },
+  "2605.12715": {
+    "affiliations": [
+      "Apple",
+      "IT University of Copenhagen"
+    ],
+    "source": "https://arxiv.org/pdf/2605.12715"
+  },
+  "2605.15220": {
+    "affiliations": [
+      "New York University",
+      "Carnegie Mellon University",
+      "Microsoft (United States)"
+    ],
+    "source": "https://openalex.org/W7161551745"
+  },
+  "2605.15403": {
+    "affiliations": [
+      "The University of Texas at Austin",
+      "Northwestern University"
+    ],
+    "source": "https://openalex.org/W7161566978"
+  },
+  "2605.15422": {
+    "affiliations": [
+      "Amazon (United States)",
+      "Google (United States)",
+      "University of Minnesota"
+    ],
+    "source": "https://openalex.org/W7161542944"
+  },
+  "2605.15514": {
+    "affiliations": [
+      "University of Illinois Urbana-Champaign",
+      "University of Bonn",
+      "Argonne National Laboratory",
+      "Amazon (United States)"
+    ],
+    "source": "https://openalex.org/W7161580318"
+  },
+  "2605.16147": {
+    "affiliations": [
+      "Yandex (Russia)"
+    ],
+    "source": "https://openalex.org/W7161562178"
+  },
+  "2605.17849": {
+    "affiliations": [
+      "Language Technologies Institute, Carnegie Mellon University"
+    ],
+    "source": "https://arxiv.org/html/2605.17849"
+  },
+  "2605.18607": {
+    "affiliations": [
+      "Mila"
+    ],
+    "source": "Main reading list"
+  },
+  "2605.19095": {
+    "affiliations": [
+      "Meta FAIR"
+    ],
+    "source": "https://arxiv.org/html/2605.19095"
+  },
+  "2605.19407": {
+    "affiliations": [
+      "Stanford University"
+    ],
+    "source": "https://arxiv.org/html/2605.19407"
+  },
+  "2605.19762": {
+    "affiliations": [
+      "University of Science and Technology of China",
+      "Zhejiang University"
+    ],
+    "source": "https://openalex.org/W7161764675"
+  },
+  "2605.20285": {
+    "affiliations": [
+      "Nvidia (United States)",
+      "University of Washington",
+      "Carnegie Mellon University",
+      "University of California San Diego"
+    ],
+    "source": "https://openalex.org/W7161988363"
+  },
+  "2605.20798": {
+    "affiliations": [
+      "Tencent"
+    ],
+    "source": "https://arxiv.org/html/2605.20798"
+  },
+  "2605.21486": {
+    "affiliations": [
+      "University of Maryland, College Park",
+      "Meta (United States)",
+      "Joint Quantum Institute"
+    ],
+    "source": "https://openalex.org/W7162036416"
+  },
+  "2605.21654": {
+    "affiliations": [
+      "Mohamed bin Zayed University of Artificial Intelligence",
+      "Independent"
+    ],
+    "source": "https://arxiv.org/pdf/2605.21654"
+  },
+  "2605.21803": {
+    "affiliations": [
+      "New York University"
+    ],
+    "source": "https://openalex.org/W7162145561"
+  },
+  "2605.22297": {
+    "affiliations": [
+      "Chinese Academy of Sciences",
+      "Peng Cheng Laboratory",
+      "Shenzhen Institutes of Advanced Technology",
+      "University of Chinese Academy of Sciences",
+      "University of Tübingen",
+      "University of Surrey",
+      "Max Planck Institute for Intelligent Systems",
+      "Tübingen AI Center",
+      "ELLIS Institute Tübingen"
+    ],
+    "source": "https://openalex.org/W7162077425"
+  },
+  "2605.22432": {
+    "affiliations": [
+      "Korea Advanced Institute of Science and Technology",
+      "Seoul National University"
+    ],
+    "source": "https://openalex.org/W7162141601"
+  },
+  "2605.22703": {
+    "affiliations": [
+      "Peking University",
+      "Alibaba Group (China)",
+      "Dartmouth College",
+      "University of Toronto"
+    ],
+    "source": "https://openalex.org/W7162111593"
+  },
+  "2605.23061": {
+    "affiliations": [
+      "JPMorgan Chase & Co (United States)"
+    ],
+    "source": "https://openalex.org/W7162299259"
+  },
+  "2605.23857": {
+    "affiliations": [
+      "Princeton University"
+    ],
+    "source": "https://openalex.org/W7162308311"
+  },
+  "2605.24326": {
+    "affiliations": [
+      "Harvard University",
+      "Meta (United States)"
+    ],
+    "source": "https://openalex.org/W7162461522"
+  },
+  "2605.25395": {
+    "affiliations": [
+      "University of Minnesota",
+      "Amazon (United States)",
+      "Chinese University of Hong Kong"
+    ],
+    "source": "https://openalex.org/W7162425165"
+  },
+  "2605.25698": {
+    "affiliations": [
+      "Peking University"
+    ],
+    "source": "https://arxiv.org/html/2605.25698"
+  },
+  "2605.25704": {
+    "affiliations": [
+      "Ant Group"
+    ],
+    "source": "https://arxiv.org/pdf/2605.25704"
+  },
+  "2605.26484": {
+    "affiliations": [
+      "Chinese Academy of Sciences",
+      "Institute of Computing Technology",
+      "University of Chinese Academy of Sciences",
+      "Alibaba Group (China)",
+      "Southeast University"
+    ],
+    "source": "https://openalex.org/W7162506741"
+  },
+  "2605.26647": {
+    "affiliations": [
+      "Peking University",
+      "ByteDance (China)"
+    ],
+    "source": "https://openalex.org/W7162536842"
+  },
+  "2605.26842": {
+    "affiliations": [
+      "Meituan"
+    ],
+    "source": "https://arxiv.org/pdf/2605.26842"
+  },
+  "2605.26895": {
+    "affiliations": [
+      "Peking University",
+      "ByteDance (China)"
+    ],
+    "source": "https://openalex.org/W7162561251"
+  },
+  "2605.26971": {
+    "affiliations": [
+      "Peking University"
+    ],
+    "source": "https://arxiv.org/html/2605.26971"
+  },
+  "2605.28079": {
+    "affiliations": [
+      "Fudan University",
+      "Meituan (China)"
+    ],
+    "source": "https://openalex.org/W7162647085"
+  },
+  "2605.28751": {
+    "affiliations": [
+      "Université Paris Dauphine-PSL"
+    ],
+    "source": "https://openalex.org/W7162677880"
+  },
+  "2605.28769": {
+    "affiliations": [
+      "Carnegie Mellon University",
+      "Google (United States)"
+    ],
+    "source": "https://openalex.org/W7162681005"
+  },
+  "2606.03825": {
+    "affiliations": [
+      "Massachusetts Institute of Technology"
+    ],
+    "source": "https://openalex.org/W7163427062"
+  },
+  "2606.03938": {
+    "affiliations": [
+      "Princeton University"
+    ],
+    "source": "https://openalex.org/W7163360564"
+  },
+  "2606.04058": {
+    "affiliations": [
+      "Massachusetts Institute of Technology"
+    ],
+    "source": "https://openalex.org/W7163508073"
+  },
+  "2606.04101": {
+    "affiliations": [
+      "Peking University",
+      "Shanghai Artificial Intelligence Laboratory"
+    ],
+    "source": "https://openalex.org/W7163556042"
+  },
+  "2606.04272": {
+    "affiliations": [
+      "Harvard University"
+    ],
+    "source": "https://openalex.org/W7163514553"
+  },
+  "2606.05014": {
+    "affiliations": [
+      "LUMIA Lab, School of Artificial Intelligence, Shanghai Jiao Tong University",
+      "Sun Yat-sen University",
+      "Shanghai Innovation Institute",
+      "Shanghai Jiao Tong University",
+      "Shanghai AI Laboratory"
+    ],
+    "source": "https://arxiv.org/html/2606.05014"
+  },
+  "2606.06470": {
+    "affiliations": [
+      "Chinese University of Hong Kong, Shenzhen",
+      "Google (United States)",
+      "Shenzhen Research Institute of Big Data",
+      "University of Illinois Urbana-Champaign"
+    ],
+    "source": "https://openalex.org/W7163675202"
+  },
+  "2606.06479": {
+    "affiliations": [
+      "MIT"
+    ],
+    "source": "https://arxiv.org/pdf/2606.06479"
+  },
+  "2606.06888": {
+    "affiliations": [
+      "University of Michigan",
+      "Korea Advanced Institute of Science and Technology"
+    ],
+    "source": "https://openalex.org/W7163919700"
+  },
+  "2606.07082": {
+    "affiliations": [
+      "Hong Kong University of Science and Technology",
+      "The University of Texas at Austin",
+      "Zhejiang University",
+      "Hong Kong Polytechnic University",
+      "University of Science and Technology of China",
+      "Beijing University of Posts and Telecommunications",
+      "Nankai University"
+    ],
+    "source": "https://openalex.org/W7163891415"
+  },
+  "2606.09821": {
+    "affiliations": [
+      "University of Illinois Urbana-Champaign",
+      "Tencent (China)",
+      "National University of Singapore"
+    ],
+    "source": "https://openalex.org/W7164034211"
+  },
+  "2606.15378": {
+    "affiliations": [
+      "Tsinghua University"
+    ],
+    "source": "https://arxiv.org/html/2606.15378"
+  },
+  "2606.17024": {
+    "affiliations": [
+      "Stanford University",
+      "Carnegie Mellon University",
+      "OpenAI"
+    ],
+    "source": "https://arxiv.org/pdf/2606.17024"
+  },
+  "2606.18246": {
+    "affiliations": [
+      "MIT"
+    ],
+    "source": "https://arxiv.org/html/2606.18246"
+  },
+  "2606.19659": {
+    "affiliations": [
+      "Meta AI"
+    ],
+    "source": "https://arxiv.org/html/2606.19659"
+  },
+  "2606.20002": {
+    "affiliations": [
+      "Alibaba Group (China)",
+      "Hong Kong University of Science and Technology",
+      "University of Hong Kong",
+      "Renmin University of China",
+      "Tsinghua University"
+    ],
+    "source": "https://openalex.org/W7165398908"
+  },
+  "2606.20008": {
+    "affiliations": [
+      "UC Berkeley",
+      "Yale University"
+    ],
+    "source": "https://openalex.org/W7165377125"
+  },
+  "2606.20097": {
+    "affiliations": [
+      "Alibaba"
+    ],
+    "source": "https://arxiv.org/pdf/2606.20097"
+  },
+  "2606.20560": {
+    "affiliations": [
+      "Google DeepMind"
+    ],
+    "source": "https://arxiv.org/html/2606.20560"
+  },
+  "2606.24020": {
+    "affiliations": [
+      "Microsoft (United States)",
+      "Microsoft Research (United Kingdom)"
+    ],
+    "source": "https://openalex.org/W7165785310"
+  },
+  "2606.24998": {
+    "affiliations": [
+      "Stanford University",
+      "Tel Aviv University"
+    ],
+    "source": "https://openalex.org/W7165876075"
+  },
+  "2606.25450": {
+    "affiliations": [
+      "Hong Kong University of Science and Technology",
+      "ByteDance (China)",
+      "Princeton University",
+      "University of Oxford"
+    ],
+    "source": "https://openalex.org/W7165861789"
+  },
+  "2606.25451": {
+    "affiliations": [
+      "University of Alberta",
+      "Beijing Institute for General Artificial Intelligence",
+      "University of Toronto",
+      "McGill University",
+      "Nvidia (United States)",
+      "Canadian Institute for Advanced Research",
+      "Alberta Machine Intelligence Institute"
+    ],
+    "source": "https://openalex.org/W7165921964"
+  },
+  "2606.26091": {
+    "affiliations": [
+      "Mila",
+      "Université de Montréal",
+      "Meta FAIR",
+      "CIFAR AI Chair"
+    ],
+    "source": "https://arxiv.org/pdf/2606.26091"
+  },
+  "2606.28436": {
+    "affiliations": [
+      "Shanghai Jiao Tong University"
+    ],
+    "source": "https://openalex.org/W7166735945"
+  },
+  "2606.29158": {
+    "affiliations": [
+      "Tsinghua University",
+      "Shanghai Qi Zhi Institute"
+    ],
+    "source": "https://openalex.org/W7166666315"
+  },
+  "2606.29526": {
+    "affiliations": [
+      "Tianjin University",
+      "Alibaba Group (China)"
+    ],
+    "source": "https://openalex.org/W7166710770"
+  },
+  "2606.29858": {
+    "affiliations": [
+      "Shanghai Jiao Tong University",
+      "Xiaohongshu (Little Red Book) (China)",
+      "Tsinghua University"
+    ],
+    "source": "https://openalex.org/W7166660119"
+  },
+  "2606.30044": {
+    "affiliations": [
+      "Tsinghua University"
+    ],
+    "source": "https://arxiv.org/html/2606.30044"
+  },
+  "2606.30406": {
+    "affiliations": [
+      "MiMo"
+    ],
+    "source": "Main reading list"
+  },
+  "2606.30626": {
+    "affiliations": [
+      "National University of Singapore",
+      "Chinese University of Hong Kong",
+      "Peking University"
+    ],
+    "source": "https://openalex.org/W7166696640"
+  },
+  "2607.02980": {
+    "affiliations": [
+      "ShanghaiTech University",
+      "Hong Kong University of Science and Technology",
+      "University of California San Diego"
+    ],
+    "source": "https://openalex.org/W7167587142"
+  },
+  "2607.04033": {
+    "affiliations": [
+      "Westlake University",
+      "Shanghai Artificial Intelligence Laboratory",
+      "Shanghai University",
+      "Shanghai Jiao Tong University",
+      "Southern University of Science and Technology",
+      "University of Chinese Academy of Sciences",
+      "Zhejiang University"
+    ],
+    "source": "https://openalex.org/W7167607814"
+  },
+  "2607.04728": {
+    "affiliations": [
+      "Renmin University of China",
+      "Jingdong (China)"
+    ],
+    "source": "https://openalex.org/W7167633257"
+  },
+  "2607.04751": {
+    "affiliations": [
+      "The Hong Kong University of Science and Technology (Guangzhou)",
+      "The Hong Kong University of Science and Technology",
+      "Shanghai Xingyunzhili Artificial Intelligence Institute"
+    ],
+    "source": "https://arxiv.org/pdf/2607.04751"
+  },
+  "2607.04763": {
+    "affiliations": [
+      "Microsoft (United States)",
+      "University of Amsterdam"
+    ],
+    "source": "https://openalex.org/W7167617612"
+  },
+  "2607.04969": {
+    "affiliations": [
+      "Technology Innovation Institute"
+    ],
+    "source": "https://openalex.org/W7167618024"
+  },
+  "2607.05184": {
+    "affiliations": [
+      "Princeton University"
+    ],
+    "source": "https://openalex.org/W7167642481"
+  },
+  "2607.05394": {
+    "affiliations": [
+      "Peking University",
+      "ByteDance (China)",
+      "Tsinghua University"
+    ],
+    "source": "https://openalex.org/W7167585196"
+  },
+  "2607.05804": {
+    "affiliations": [
+      "Tencent (China)",
+      "Fudan University"
+    ],
+    "source": "https://openalex.org/W7167713325"
+  },
+  "2607.07386": {
+    "affiliations": [
+      "Université Paris Sciences et Lettres",
+      "École Normale Supérieure - PSL",
+      "University of Tübingen",
+      "Institut national de recherche en sciences et technologies du numérique"
+    ],
+    "source": "https://openalex.org/W7167845829"
+  },
+  "2607.07508": {
+    "affiliations": [
+      "Tsinghua University"
+    ],
+    "source": "https://openalex.org/W7167815111"
+  },
+  "2607.08646": {
+    "affiliations": [
+      "Peking University",
+      "ModelBest Inc",
+      "Tsinghua University",
+      "Shanghai Jiao Tong University"
+    ],
+    "source": "https://arxiv.org/html/2607.08646"
+  },
+  "2607.08964": {
+    "affiliations": [
+      "Tencent (China)",
+      "University of Maryland, College Park",
+      "University of Georgia",
+      "Indiana University",
+      "National University of Singapore",
+      "University of Minnesota",
+      "Washington University in St. Louis",
+      "Carnegie Mellon University",
+      "Hong Kong Polytechnic University",
+      "Lehigh University"
+    ],
+    "source": "https://openalex.org/W7168172066"
+  },
+  "2607.09024": {
+    "affiliations": [
+      "Google DeepMind",
+      "University of Toronto",
+      "University College London",
+      "University of Oxford",
+      "MIT",
+      "Lund University"
+    ],
+    "source": "https://arxiv.org/html/2607.09024"
+  },
+  "2607.09657": {
+    "affiliations": [
+      "University of Science and Technology of China",
+      "Shanghai Artificial Intelligence Laboratory",
+      "Zhejiang University",
+      "Shanghai Jiao Tong University"
+    ],
+    "source": "https://openalex.org/W7168121566"
+  },
+  "2607.11052": {
+    "affiliations": [
+      "MIT CSAIL",
+      "Microsoft Research",
+      "Harvard University"
+    ],
+    "source": "https://arxiv.org/html/2607.11052"
+  },
+  "2607.12395": {
+    "affiliations": [
+      "Renmin University of China",
+      "Ant Group (China)",
+      "Tsinghua University",
+      "Zhejiang University"
+    ],
+    "source": "https://openalex.org/W7168354557"
+  },
+  "2607.13095": {
+    "affiliations": [
+      "Xiaomi"
+    ],
+    "source": "https://arxiv.org/pdf/2607.13095"
+  },
+  "2607.13188": {
+    "affiliations": [
+      "Google (United States)",
+      "Stony Brook University",
+      "Google DeepMind (United Kingdom)"
+    ],
+    "source": "https://openalex.org/W7168763401"
+  },
+  "2607.13394": {
+    "affiliations": [
+      "Microsoft (United States)"
+    ],
+    "source": "https://openalex.org/W7168512064"
+  },
+  "2607.16097": {
+    "affiliations": [
+      "NYU",
+      "Columbia University"
+    ],
+    "source": "https://arxiv.org/pdf/2607.16097"
+  },
+  "2607.18082": {
+    "affiliations": [
+      "ByteDance (China)",
+      "Zhejiang University"
+    ],
+    "source": "https://openalex.org/W7169884067"
+  },
+  "2607.18110": {
+    "affiliations": [
+      "Microsoft (United States)",
+      "Tsinghua University",
+      "Peking University"
+    ],
+    "source": "https://openalex.org/W7169865782"
+  },
+  "2607.20594": {
+    "affiliations": [
+      "Fudan University",
+      "Peking University"
+    ],
+    "source": "https://openalex.org/W7170345061"
+  },
+  "2607.21453": {
+    "affiliations": [
+      "Google DeepMind"
+    ],
+    "source": "https://arxiv.org/html/2607.21453"
+  },
+  "2607.25271": {
+    "affiliations": [
+      "Harvard University",
+      "MIT Computer Science and Artificial Intelligence Laboratory"
+    ],
+    "source": "https://openalex.org/W7171663499"
+  },
+  "2607.25970": {
+    "affiliations": [
+      "Institut national de recherche en sciences et technologies du numérique",
+      "Université Paris Dauphine-PSL"
+    ],
+    "source": "https://openalex.org/W7171649755"
+  },
+  "2607.26760": {
+    "affiliations": [
+      "Renmin University of China",
+      "Shanghai Jiao Tong University",
+      "National University of Singapore",
+      "Tongji University"
+    ],
+    "source": "https://openalex.org/W7171857741"
+  },
+  "2607.27919": {
+    "affiliations": [
+      "Shanghai Jiao Tong University",
+      "Shanghai Artificial Intelligence Laboratory",
+      "Tsinghua University"
+    ],
+    "source": "https://openalex.org/W7172172297"
+  },
+  "2607.28109": {
+    "affiliations": [
+      "Peking University",
+      "Tencent (China)",
+      "The Hong Kong University of Science and Technology (Guangzhou)"
+    ],
+    "source": "https://openalex.org/W7171999554"
+  },
+  "2607.28263": {
+    "affiliations": [
+      "Tsinghua University",
+      "Tencent (China)"
+    ],
+    "source": "https://openalex.org/W7172016991"
+  },
+  "2607.28611": {
+    "affiliations": [
+      "Adobe Systems (United States)"
+    ],
+    "source": "https://openalex.org/W7172172699"
+  },
+  "2608.01284": {
+    "affiliations": [
+      "NVIDIA"
+    ],
+    "source": "https://arxiv.org/html/2608.01284"
+  },
+  "2608.01662": {
+    "affiliations": [
+      "Meituan LongCat Team"
+    ],
+    "source": "https://arxiv.org/pdf/2608.01662"
+  },
+  "2608.02352": {
+    "affiliations": [
+      "Qwen"
+    ],
+    "source": "https://arxiv.org/pdf/2608.02352"
+  },
+  "2608.05000": {
+    "affiliations": [
+      "Meta FAIR",
+      "University of Oxford"
+    ],
+    "source": "Main reading list"
+  },
+  "2608.05141": {
+    "affiliations": [
+      "Technische Universität Darmstadt",
+      "National Research Center for Applied Cybersecurity ATHENE",
+      "University of Würzburg"
+    ],
+    "source": "https://openalex.org/W7197032930"
+  },
+  "2608.05987": {
+    "affiliations": [
+      "Meituan (China)",
+      "Tsinghua University",
+      "Zhejiang University"
+    ],
+    "source": "https://openalex.org/W7201837771"
+  },
+  "2608.07110": {
+    "affiliations": [
+      "Shanghai Jiao Tong University",
+      "ByteDance (China)",
+      "Shanghai Innovation Institute"
+    ],
+    "source": "https://openalex.org/W7202143289"
+  },
+  "2608.07222": {
+    "affiliations": [
+      "FAIR at Meta"
+    ],
+    "source": "https://arxiv.org/html/2608.07222"
+  },
+  "2608.08888": {
+    "affiliations": [
+      "Johns Hopkins University",
+      "Princeton University",
+      "Microsoft (United States)"
+    ],
+    "source": "https://openalex.org/W7202159197"
+  },
+  "2608.10296": {
+    "affiliations": [
+      "Carnegie Mellon University",
+      "University of Washington"
+    ],
+    "source": "https://arxiv.org/html/2608.10296"
+  },
+  "2608.11612": {
+    "affiliations": [
+      "New York University",
+      "Princeton University",
+      "Nvidia (United States)",
+      "Yale University",
+      "Microsoft (United States)"
+    ],
+    "source": "https://openalex.org/W7202379483"
+  },
+  "2608.11669": {
+    "affiliations": [
+      "University of Arizona",
+      "Carnegie Mellon University",
+      "The University of Texas at Dallas",
+      "University of Pennsylvania"
+    ],
+    "source": "https://openalex.org/W7202353701"
+  },
+  "2608.11859": {
+    "affiliations": [
+      "FAIR at MSL Meta",
+      "New York University"
+    ],
+    "source": "https://arxiv.org/html/2608.11859"
+  },
+  "2608.12218": {
+    "affiliations": [
+      "Johns Hopkins University"
+    ],
+    "source": "https://openalex.org/W7202366059"
+  },
+  "2608.14071": {
+    "affiliations": [
+      "Tsinghua University",
+      "ByteDance Seed"
+    ],
+    "source": "https://arxiv.org/pdf/2608.14071"
+  },
+  "2608.17286": {
+    "affiliations": [
+      "Luma AI"
+    ],
+    "source": "https://arxiv.org/pdf/2608.17286"
+  },
+  "2608.17981": {
+    "affiliations": [
+      "Google DeepMind (United Kingdom)",
+      "The University of Texas at Austin"
+    ],
+    "source": "https://openalex.org/W7203741675"
+  },
+  "2608.18486": {
+    "affiliations": [
+      "University of Southern California"
+    ],
+    "source": "https://openalex.org/W7203930367"
+  },
+  "2608.19197": {
+    "affiliations": [
+      "University of Washington",
+      "Stanford University",
+      "Northeastern University",
+      "Carnegie Mellon University",
+      "MIT",
+      "National University of Singapore",
+      "Seoul National University",
+      "Stevens Institute of Technology",
+      "University of Chicago"
+    ],
+    "source": "https://arxiv.org/pdf/2608.19197"
+  },
+  "2608.20061": {
+    "affiliations": [
+      "Kakao Corporation (South Korea)"
+    ],
+    "source": "https://openalex.org/W7203909779"
+  },
+  "2608.24814": {
+    "affiliations": [
+      "Peking University"
+    ],
+    "source": "https://arxiv.org/html/2608.24814"
+  },
+  "2608.30627": {
+    "affiliations": [
+      "Peking University",
+      "ByteDance (China)",
+      "Nanjing University"
+    ],
+    "source": "https://openalex.org/W7204968977"
+  },
+  "2609.39137": {
+    "affiliations": [
+      "Alibaba Group (China)"
+    ],
+    "source": "https://openalex.org/W7215107272"
+  },
+  "2609.40295": {
+    "affiliations": [
+      "University of Maryland, College Park"
+    ],
+    "source": "https://openalex.org/W7215037500"
+  },
+  "2610.04518": {
+    "affiliations": [
+      "University of Lisbon",
+      "Instituto de Telecomunicações",
+      "Instituto Superior Técnico"
+    ],
+    "source": "https://openalex.org/W7220712626"
+  },
+  "2610.04906": {
+    "affiliations": [
+      "Tencent (China)",
+      "Fudan University"
+    ],
+    "source": "https://openalex.org/W7220673804"
+  },
+  "2610.08975": {
+    "affiliations": [
+      "Princeton University",
+      "Stanford University",
+      "University of California San Diego"
+    ],
+    "source": "https://openalex.org/W7221029311"
+  },
+  "2610.10478": {
+    "affiliations": [
+      "NVIDIA",
+      "UC Berkeley"
+    ],
+    "source": "https://arxiv.org/html/2610.10478"
+  },
+  "2610.13630": {
+    "affiliations": [
+      "Shanghai Jiao Tong University",
+      "Xiaohongshu (Little Red Book) (China)",
+      "Shanghai Innovation Institute",
+      "Peking University"
+    ],
+    "source": "https://openalex.org/W7221528012"
+  },
+  "2610.15965": {
+    "affiliations": [
+      "UC Berkeley",
+      "Ai2"
+    ],
+    "source": "https://arxiv.org/html/2610.15965"
+  },
+  "2610.17590": {
+    "affiliations": [
+      "Cornell University",
+      "Cornell Tech",
+      "Amazon (United States)"
+    ],
+    "source": "https://openalex.org/W7221762083"
+  },
+  "2610.19443": {
+    "affiliations": [
+      "Chinese University of Hong Kong",
+      "Tencent (China)"
+    ],
+    "source": "https://openalex.org/W7221928500"
+  },
+  "2610.29352": {
+    "affiliations": [
+      "Tsinghua University"
+    ],
+    "source": "https://openalex.org/W7223233371"
+  },
+  "2610.31642": {
+    "affiliations": [
+      "Google DeepMind"
+    ],
+    "source": "https://arxiv.org/html/2610.31642"
+  },
+  "2610.31867": {
+    "affiliations": [
+      "Princeton University",
+      "Stanford University"
+    ],
+    "source": "https://arxiv.org/html/2610.31867"
+  },
+  "2610.32057": {
+    "affiliations": [
+      "University of Edinburgh",
+      "Tencent (China)"
+    ],
+    "source": "https://openalex.org/W7223702098"
+  },
+  "2610.34514": {
+    "affiliations": [
+      "University of Cambridge",
+      "Google DeepMind (United Kingdom)"
+    ],
+    "source": "https://openalex.org/W7223984944"
+  },
+  "2610.34572": {
+    "affiliations": [
+      "Leibniz University Hannover",
+      "L3S Research Center",
+      "Humboldt-Universität zu Berlin"
+    ],
+    "source": "https://openalex.org/W7224007696"
+  },
+  "2610.36983": {
+    "affiliations": [
+      "Jingdong (China)",
+      "University of Oxford"
+    ],
+    "source": "https://openalex.org/W7224100184"
+  },
+  "2610.37842": {
+    "affiliations": [
+      "New York University",
+      "Princeton University"
+    ],
+    "source": "https://openalex.org/W7224838683"
+  },
+  "2610.38331": {
+    "affiliations": [
+      "MIT"
+    ],
+    "source": "https://arxiv.org/pdf/2610.38331"
+  },
+  "2610.40362": {
+    "affiliations": [
+      "Peking University",
+      "ByteDance (China)"
+    ],
+    "source": "https://openalex.org/W7224758277"
+  },
+  "2610.40564": {
+    "affiliations": [
+      "Carnegie Mellon University",
+      "Johns Hopkins University"
+    ],
+    "source": "https://openalex.org/W7224933740"
+  },
+  "2610.41073": {
+    "affiliations": [
+      "Stanford University"
+    ],
+    "source": "https://openalex.org/W7225105217"
+  },
+  "2610.41711": {
+    "affiliations": [
+      "ByteDance (China)",
+      "Tsinghua University"
+    ],
+    "source": "https://openalex.org/W7225084174"
+  },
+  "2611.02270": {
+    "affiliations": [
+      "Stanford University"
+    ],
+    "source": "https://arxiv.org/html/2611.02270"
+  },
+  "2611.03142": {
+    "affiliations": [
+      "Shanghai Jiao Tong University",
+      "Xiaohongshu (Little Red Book) (China)",
+      "Shanghai Innovation Institute"
+    ],
+    "source": "https://openalex.org/W7225139422"
+  },
+  "2611.03590": {
+    "affiliations": [
+      "The University of Texas at Austin",
+      "Carnegie Mellon University"
+    ],
+    "source": "https://openalex.org/W7225174416"
+  },
+  "2611.03633": {
+    "affiliations": [
+      "Carnegie Mellon University"
+    ],
+    "source": "https://arxiv.org/pdf/2611.03633"
+  },
+  "2611.07232": {
+    "affiliations": [
+      "UC San Diego",
+      "Carnegie Mellon University"
+    ],
+    "source": "https://arxiv.org/pdf/2611.07232"
+  },
+  "2611.09412": {
+    "affiliations": [
+      "Ollscoil na Gaillimhe – University of Galway",
+      "Taighde Éireann - Research Ireland",
+      "Canadian Institute for Advanced Research",
+      "Mila - Quebec Artificial Intelligence Institute",
+      "Université Laval",
+      "University of California, Merced"
+    ],
+    "source": "https://openalex.org/W7225627158"
+  },
+  "2611.09501": {
+    "affiliations": [
+      "École nationale des ponts et chaussées",
+      "Institut national de recherche en sciences et technologies du numérique",
+      "Centre Inria de Paris"
+    ],
+    "source": "https://openalex.org/W7225644861"
+  },
+  "2611.20404": {
+    "affiliations": [
+      "Carnegie Mellon University",
+      "University of Southern California"
+    ],
+    "source": "https://openalex.org/W7234754370"
+  },
+  "2611.30634": {
+    "affiliations": [
+      "Beijing University of Posts and Telecommunications"
+    ],
+    "source": "https://openalex.org/W7239403271"
+  },
+  "2611.31094": {
+    "affiliations": [
+      "National University of Singapore"
+    ],
+    "source": "https://openalex.org/W7239365538"
+  },
+  "2611.31154": {
+    "affiliations": [
+      "Yale University",
+      "University of Hong Kong"
+    ],
+    "source": "https://openalex.org/W7239388449"
+  },
+  "2611.32039": {
+    "affiliations": [
+      "Alibaba Group (China)",
+      "Zhejiang University"
+    ],
+    "source": "https://openalex.org/W7239731927"
+  },
+  "2611.32057": {
+    "affiliations": [
+      "NVIDIA"
+    ],
+    "source": "https://arxiv.org/pdf/2611.32057"
+  },
+  "2611.33102": {
+    "affiliations": [
+      "Carnegie Mellon University",
+      "University of Illinois Urbana-Champaign",
+      "Harvard University"
+    ],
+    "source": "https://openalex.org/W7239873313"
+  },
+  "2611.34051": {
+    "affiliations": [
+      "Southern University of Science and Technology",
+      "The Hong Kong University of Science and Technology (Guangzhou)",
+      "University of Science and Technology of China",
+      "Shanghai Jiao Tong University",
+      "Hong Kong University of Science and Technology"
+    ],
+    "source": "https://openalex.org/W7240071976"
+  },
+  "2611.34276": {
+    "affiliations": [
+      "Meituan"
+    ],
+    "source": "https://arxiv.org/pdf/2611.34276"
+  },
+  "2611.34923": {
+    "affiliations": [
+      "ByteDance (China)",
+      "Huazhong University of Science and Technology",
+      "University of Toronto"
+    ],
+    "source": "https://openalex.org/W7240026611"
+  },
+  "2611.35517": {
+    "affiliations": [
+      "FAIR, Meta Superintelligence Labs"
+    ],
+    "source": "https://arxiv.org/html/2611.35517"
+  },
+  "2611.36205": {
+    "affiliations": [
+      "Meituan LongCat Team"
+    ],
+    "source": "https://arxiv.org/pdf/2611.36205"
+  },
+  "2611.37471": {
+    "affiliations": [
+      "University of Warsaw",
+      "Qualcomm (United States)",
+      "Nvidia (United States)"
+    ],
+    "source": "https://openalex.org/W7241669730"
+  },
+  "2611.37952": {
+    "affiliations": [
+      "Tencent (China)",
+      "Chinese University of Hong Kong",
+      "The Hong Kong University of Science and Technology (Guangzhou)",
+      "Nvidia (United States)",
+      "Hong Kong University of Science and Technology"
+    ],
+    "source": "https://openalex.org/W7241582786"
+  },
+  "2612.00568": {
+    "affiliations": [
+      "Meta AI"
+    ],
+    "source": "https://arxiv.org/pdf/2612.00568"
+  },
+  "2612.02061": {
+    "affiliations": [
+      "Stanford University"
+    ],
+    "source": "https://arxiv.org/html/2612.02061"
+  },
+  "2612.02442": {
+    "affiliations": [
+      "Xi'an Jiaotong University",
+      "Zhejiang University",
+      "Fudan University",
+      "Microsoft (United States)"
+    ],
+    "source": "https://openalex.org/W7242212342"
+  },
+  "2612.02448": {
+    "affiliations": [
+      "Apple (United States)"
+    ],
+    "source": "https://openalex.org/W7242266522"
+  },
+  "2612.07110": {
+    "affiliations": [
+      "Harvard University"
+    ],
+    "source": "https://openalex.org/W7247341252"
+  },
+  "2612.07395": {
+    "affiliations": [
+      "MiniMax",
+      "Peking University",
+      "Tsinghua University"
+    ],
+    "source": "Main reading list"
+  },
+  "2612.11363": {
+    "affiliations": [
+      "Chinese University of Hong Kong",
+      "Tencent (China)",
+      "Shanghai Artificial Intelligence Laboratory",
+      "Tsinghua University",
+      "Fudan University",
+      "Peking University",
+      "University of Illinois Urbana-Champaign",
+      "Nanyang Technological University"
+    ],
+    "source": "https://openalex.org/W7248859190"
+  },
+  "2612.11463": {
+    "affiliations": [
+      "KlingAI Research"
+    ],
+    "source": "https://arxiv.org/pdf/2612.11463"
+  },
+  "2612.12933": {
+    "affiliations": [
+      "University of California, Irvine"
+    ],
+    "source": "https://openalex.org/W7249821966"
+  },
+  "2612.13385": {
+    "affiliations": [
+      "Shanghai Jiao Tong University"
+    ],
+    "source": "https://openalex.org/W7249628961"
+  },
+  "2612.13552": {
+    "affiliations": [
+      "Carnegie Mellon University",
+      "UC Berkeley",
+      "Amazon (United States)"
+    ],
+    "source": "https://openalex.org/W7249867593"
+  },
+  "2612.14224": {
+    "affiliations": [
+      "Tencent AMS, China",
+      "Beihang University, China",
+      "Peking University, China",
+      "Tencent Hunyuan, China",
+      "Tsinghua University, China"
+    ],
+    "source": "https://arxiv.org/html/2612.14224"
+  },
+  "2612.16107": {
+    "affiliations": [
+      "Cornell University",
+      "Stanford University"
+    ],
+    "source": "https://openalex.org/W7250276896"
+  },
+  "2612.20186": {
+    "affiliations": [
+      "National University of Singapore",
+      "Chinese Academy of Sciences",
+      "Singapore Management University"
+    ],
+    "source": "https://openalex.org/W7252307096"
+  },
+  "2612.22625": {
+    "affiliations": [
+      "Meta (United States)"
+    ],
+    "source": "https://openalex.org/W7252438422"
+  },
+  "2612.22671": {
+    "affiliations": [
+      "Shanghai Jiao Tong University",
+      "Shanghai Artificial Intelligence Laboratory",
+      "Tsinghua University",
+      "Fudan University",
+      "University of Science and Technology of China",
+      "Nanyang Technological University"
+    ],
+    "source": "https://openalex.org/W7252440200"
+  },
+  "2612.25599": {
+    "affiliations": [
+      "University of Illinois Urbana-Champaign",
+      "Princeton University"
+    ],
+    "source": "https://openalex.org/W7252632678"
+  },
+  "2612.26601": {
+    "affiliations": [
+      "University of Cambridge",
+      "École Polytechnique Fédérale de Lausanne",
+      "Imperial College London"
+    ],
+    "source": "https://openalex.org/W7252686080"
+  },
+  "2612.30467": {
+    "affiliations": [
+      "Beihang University"
+    ],
+    "source": "https://openalex.org/W7253891622"
+  },
+  "2612.34421": {
+    "affiliations": [
+      "Ant Group (China)",
+      "Zhejiang University",
+      "Shanghai Jiao Tong University"
+    ],
+    "source": "https://openalex.org/W7253992740"
+  },
+  "2612.35519": {
+    "affiliations": [
+      "Baidu (China)"
+    ],
+    "source": "https://openalex.org/W7253983563"
+  },
+  "2612.36000": {
+    "affiliations": [
+      "Meta FAIR"
+    ],
+    "source": "Main reading list"
+  },
+  "2612.36051": {
+    "affiliations": [
+      "NVIDIA"
+    ],
+    "source": "https://arxiv.org/html/2612.36051"
+  },
+  "2612.37542": {
+    "affiliations": [
+      "Tencent"
+    ],
+    "source": "https://arxiv.org/pdf/2612.37542"
+  },
+  "2612.37726": {
+    "affiliations": [
+      "New York University",
+      "University of Amsterdam",
+      "University of Tübingen",
+      "Johns Hopkins University",
+      "London School of Economics and Political Science"
+    ],
+    "source": "https://openalex.org/W7254165371"
+  },
+  "2612.39594": {
+    "affiliations": [
+      "NVIDIA"
+    ],
+    "source": "https://arxiv.org/pdf/2612.39594"
+  },
+  "2612.41057": {
+    "affiliations": [
+      "Microsoft Research"
+    ],
+    "source": "https://arxiv.org/html/2612.41057"
+  }
+}

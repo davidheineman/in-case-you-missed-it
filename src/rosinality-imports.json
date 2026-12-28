@@ -1,0 +1,1263 @@
+{
+  "arxiv:2102.11972": {
+    "affiliation_source": "https://openalex.org/W3214373999",
+    "affiliations": [
+      "Google",
+      "New York University",
+      "University of North Carolina at Chapel Hill",
+      "Westlake University",
+      "Baidu",
+      "University of Chester"
+    ],
+    "authors": [
+      "Sharan Narang",
+      "Hyung Won Chung",
+      "Yi Tay",
+      "William Fedus",
+      "Thibault Fevry",
+      "Michael Matena",
+      "Karishma Malkan",
+      "Noah Fiedel",
+      "Noam Shazeer",
+      "Zhenzhong Lan",
+      "Yanqi Zhou",
+      "Wei Li",
+      "Nan Ding",
+      "Jake Marcus",
+      "Adam Roberts",
+      "Colin Raffel"
+    ],
+    "date": "2021-02-23",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_import": "added from rosinality",
+    "title": "Do Transformer Modifications Transfer Across Implementations and Applications?",
+    "url": "https://arxiv.org/abs/2102.11972"
+  },
+  "arxiv:2205.10487": {
+    "affiliation_source": "https://arxiv.org/pdf/2205.10487",
+    "affiliations": [
+      "Anthropic"
+    ],
+    "authors": [
+      "Danny Hernandez",
+      "Tom Brown",
+      "Tom Conerly",
+      "Nova DasSarma",
+      "Dawn Drain",
+      "Sheer El-Showk",
+      "Nelson Elhage",
+      "Zac Hatfield-Dodds",
+      "Tom Henighan",
+      "Tristan Hume",
+      "Scott Johnston",
+      "Ben Mann",
+      "Chris Olah",
+      "Catherine Olsson",
+      "Dario Amodei",
+      "Nicholas Joseph",
+      "Jared Kaplan",
+      "Sam McCandlish"
+    ],
+    "date": "2022-05-21",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_import": "added from rosinality",
+    "title": "Scaling Laws and Interpretability of Learning from Repeated Data",
+    "url": "https://arxiv.org/abs/2205.10487"
+  },
+  "arxiv:2304.09871": {
+    "affiliation_source": "https://arxiv.org/pdf/2304.09871",
+    "affiliations": [
+      "Meta FAIR"
+    ],
+    "authors": [
+      "Igor Molybog",
+      "Peter Albert",
+      "Moya Chen",
+      "Zachary DeVito",
+      "David Esiobu",
+      "Naman Goyal",
+      "Punit Singh Koura",
+      "Sharan Narang",
+      "Andrew Poulton",
+      "Ruan Silva",
+      "Binh Tang",
+      "Diana Liskovich",
+      "Puxin Xu",
+      "Yuchen Zhang",
+      "Melanie Kambadur",
+      "Stephen Roller",
+      "Susan Zhang"
+    ],
+    "date": "2023-04-19",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_import": "added from rosinality",
+    "title": "A Theory on Adam Instability in Large-Scale Machine Learning",
+    "url": "https://arxiv.org/abs/2304.09871"
+  },
+  "arxiv:2505.13898": {
+    "affiliation_source": "https://arxiv.org/html/2505.13898",
+    "affiliations": [
+      "Stanford University, Stanford, CA, USA"
+    ],
+    "authors": [
+      "Róbert Csordás",
+      "Christopher D. Manning",
+      "Christopher Potts"
+    ],
+    "date": "2025-05-20",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_comment_url": "https://x.com/rosinality/status/2019649160400777467",
+    "rosinality_import": "added from rosinality",
+    "title": "Do Language Models Use Their Depth Efficiently?",
+    "url": "https://arxiv.org/abs/2505.13898"
+  },
+  "arxiv:2506.02285": {
+    "affiliation_source": "https://arxiv.org/html/2506.02285",
+    "affiliations": [
+      "Meta FAIR"
+    ],
+    "authors": [
+      "Aaron Defazio"
+    ],
+    "date": "2025-06-02",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_comment_url": "https://x.com/rosinality/status/2009544038547140848",
+    "rosinality_import": "added from rosinality",
+    "title": "Why Gradients Rapidly Increase Near the End of Training",
+    "url": "https://arxiv.org/abs/2506.02285"
+  },
+  "arxiv:2601.16443": {
+    "affiliation_source": "https://openalex.org/W7125695819",
+    "affiliations": [
+      "Stanford University",
+      "Microsoft",
+      "University of Wisconsin–Madison"
+    ],
+    "authors": [
+      "Kanishk Gandhi",
+      "Shivam Garg",
+      "Noah D. Goodman",
+      "Dimitris Papailiopoulos"
+    ],
+    "date": "2026-01-23",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_import": "added from rosinality",
+    "title": "Endless Terminals: Scaling RL Environments for Terminal Agents",
+    "url": "https://arxiv.org/abs/2601.16443"
+  },
+  "arxiv:2601.16979": {
+    "affiliation_source": "https://openalex.org/W7125705394",
+    "affiliations": [
+      "Meta FAIR",
+      "University of Maryland, College Park"
+    ],
+    "authors": [
+      "Dayal Singh Kalra",
+      "Jean-Christophe Gagnon-Audet",
+      "Andrey Gromov",
+      "Ishita Mediratta",
+      "Kelvin Niu",
+      "Alexander H Miller",
+      "Michael Shvartsman"
+    ],
+    "date": "2026-01-23",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_import": "added from rosinality",
+    "title": "A Scalable Measure of Loss Landscape Curvature for Analyzing the Training Dynamics of LLMs",
+    "url": "https://arxiv.org/abs/2601.16979"
+  },
+  "arxiv:2601.18795": {
+    "affiliation_source": "https://openalex.org/W7125773359",
+    "affiliations": [
+      "Carnegie Mellon University",
+      "University of Southern California"
+    ],
+    "authors": [
+      "Amrith Setlur",
+      "Zijian Wang",
+      "Andrew Cohen",
+      "Paria Rashidinejad",
+      "Sang Michael Xie"
+    ],
+    "date": "2026-01-26",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_import": "added from rosinality",
+    "title": "Reuse your FLOPs: Scaling RL on Hard Problems by Conditioning on Very Off-Policy Prefixes",
+    "url": "https://arxiv.org/abs/2601.18795"
+  },
+  "arxiv:2602.00277": {
+    "affiliation_source": "https://openalex.org/W7127283483",
+    "affiliations": [
+      "Meta FAIR",
+      "The Ohio State University"
+    ],
+    "authors": [
+      "Omkar Salpekar",
+      "Rohan Varma",
+      "Kenny Yu",
+      "Vladimir Ivanov",
+      "Yang Wang",
+      "Ahmed Sharif",
+      "Min Si",
+      "Shawn Xu",
+      "Feng Tian",
+      "Shengbao Zheng",
+      "Tristan Rice",
+      "Ankush Garg",
+      "Shangfu Peng",
+      "Shreyas Siravara",
+      "Wenyin Fu",
+      "Rodrigo de Castro",
+      "Adithya Gangidi",
+      "Andrey Obraztsov",
+      "Sharan Narang",
+      "Sergey Edunov",
+      "Maxim Naumov",
+      "Chunqiang Tang",
+      "Mathew Oldham"
+    ],
+    "date": "2026-01-30",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_import": "added from rosinality",
+    "title": "Training LLMs with Fault Tolerant HSDP on 100,000 GPUs",
+    "url": "https://arxiv.org/abs/2602.00277"
+  },
+  "arxiv:2602.02361": {
+    "affiliation_source": "https://openalex.org/W7127313653",
+    "affiliations": [
+      "Alibaba Group",
+      "Zhejiang University"
+    ],
+    "authors": [
+      "Mouxiang Chen",
+      "Lei Zhang",
+      "Yunlong Feng",
+      "Xuwu Wang",
+      "Wenting Zhao",
+      "Ruisheng Cao",
+      "Jiaxi Yang",
+      "Jiawei Chen",
+      "Mingze Li",
+      "Zeyao Ma",
+      "Hao Ge",
+      "Zongmeng Zhang",
+      "Zeyu Cui",
+      "Dayiheng Liu",
+      "Jingren Zhou",
+      "Jianling Sun",
+      "Junyang Lin",
+      "Binyuan Hui",
+      "Zhongxin Liu"
+    ],
+    "date": "2026-02-02",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_import": "added from rosinality",
+    "title": "SWE-Universe: Scale Real-World Verifiable Environments to Millions",
+    "url": "https://arxiv.org/abs/2602.02361"
+  },
+  "arxiv:2602.03702": {
+    "affiliation_source": "https://openalex.org/W7127646912",
+    "affiliations": [
+      "Harvard University"
+    ],
+    "authors": [
+      "Alexandru Meterez",
+      "Pranav Ajit Nair",
+      "Depen Morwani",
+      "Cengiz Pehlevan",
+      "Sham Kakade"
+    ],
+    "date": "2026-02-03",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_import": "added from rosinality",
+    "title": "Anytime Pretraining: Horizon-Free Learning-Rate Schedules with Weight Averaging",
+    "url": "https://arxiv.org/abs/2602.03702"
+  },
+  "arxiv:2602.06019": {
+    "affiliation_source": "https://openalex.org/W7127884920",
+    "affiliations": [
+      "University of Maryland, College Park",
+      "Lawrence Livermore National Laboratory",
+      "Columbia University"
+    ],
+    "authors": [
+      "John Kirchenbauer",
+      "Abhimanyu Hans",
+      "Brian Bartoldson",
+      "Micah Goldblum",
+      "Ashwinee Panda",
+      "Tom Goldstein"
+    ],
+    "date": "2026-02-05",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_comment_url": "https://x.com/rosinality/status/2037168177709294045",
+    "rosinality_import": "added from rosinality",
+    "title": "Multi-Token Prediction via Self-Distillation",
+    "url": "https://arxiv.org/abs/2602.06019"
+  },
+  "arxiv:2602.12237": {
+    "affiliation_source": "https://openalex.org/W7128793074",
+    "affiliations": [
+      "Allen Institute for Artificial Intelligence",
+      "Stanford University",
+      "University of Washington"
+    ],
+    "authors": [
+      "Mayee F. Chen",
+      "Tyler Murray",
+      "David Heineman",
+      "Matt Jordan",
+      "Hannaneh Hajishirzi",
+      "Christopher Ré",
+      "Luca Soldaini",
+      "Kyle Lo"
+    ],
+    "date": "2026-02-12",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_import": "added from rosinality",
+    "title": "Olmix: A Framework for Data Mixing Throughout LM Development",
+    "url": "https://arxiv.org/abs/2602.12237"
+  },
+  "arxiv:2602.15210": {
+    "affiliation_source": "https://arxiv.org/pdf/2602.15210",
+    "affiliations": [
+      "DatologyAI"
+    ],
+    "authors": [
+      "DatologyAI",
+      ":",
+      "Aldo Gael Carranza",
+      "Kaleigh Mentzer",
+      "Ricardo Pio Monti",
+      "Alex Fang",
+      "Alvin Deng",
+      "Amro Abbas",
+      "Anshuman Suri",
+      "Brett Larsen",
+      "Cody Blakeney",
+      "Darren Teh",
+      "David Schwab",
+      "Diego Kiner",
+      "Fan Pan",
+      "Haakon Mongstad",
+      "Haoli Yin",
+      "Jack Urbanek",
+      "Jason Lee",
+      "Jason Telanoff",
+      "Josh Wills",
+      "Luke Merrick",
+      "Maximilian Böther",
+      "Parth Doshi",
+      "Paul Burstein",
+      "Pratyush Maini",
+      "Rishabh Adiga",
+      "Siddharth Joshi",
+      "Spandan Das",
+      "Tony Jiang",
+      "Vineeth Dorna",
+      "Zhengping Wang",
+      "Bogdan Gaza",
+      "Ari Morcos",
+      "Matthew Leavitt"
+    ],
+    "date": "2026-02-16",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_import": "added from rosinality",
+    "title": "ÜberWeb: Insights from Multilingual Curation for a 20-Trillion-Token Dataset",
+    "url": "https://arxiv.org/abs/2602.15210"
+  },
+  "arxiv:2602.19548": {
+    "affiliation_source": "https://arxiv.org/html/2602.19548",
+    "affiliations": [
+      "University of Washington"
+    ],
+    "authors": [
+      "Jeffrey Li",
+      "Josh Gardner",
+      "Doug Kang",
+      "Fangping Shi",
+      "Karanjeet Singh",
+      "Chun-Liang Li",
+      "Herumb Shandilya",
+      "David Hall",
+      "Oncel Tuzel",
+      "Percy Liang",
+      "Ludwig Schmidt",
+      "Hadi Pour Ansari",
+      "Fartash Faghri"
+    ],
+    "date": "2026-02-23",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_import": "added from rosinality",
+    "title": "Beyond a Single Extractor: Re-thinking HTML-to-Text Extraction for LLM Pretraining",
+    "url": "https://arxiv.org/abs/2602.19548"
+  },
+  "arxiv:2602.21193": {
+    "affiliation_source": "https://arxiv.org/pdf/2602.21193",
+    "affiliations": [
+      "NVIDIA"
+    ],
+    "authors": [
+      "Renjie Pi",
+      "Grace Lam",
+      "Mohammad Shoeybi",
+      "Pooya Jannaty",
+      "Bryan Catanzaro",
+      "Wei Ping"
+    ],
+    "date": "2026-02-24",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_import": "added from rosinality",
+    "title": "On Data Engineering for Scaling LLM Terminal Capabilities",
+    "url": "https://arxiv.org/abs/2602.21193"
+  },
+  "arxiv:2603.12151": {
+    "affiliation_source": "https://openalex.org/W7135187191",
+    "affiliations": [
+      "University of California San Diego",
+      "Mohamed bin Zayed University of Artificial Intelligence",
+      "Carnegie Mellon University"
+    ],
+    "authors": [
+      "Zhoujun Cheng",
+      "Yutao Xie",
+      "Yuxiao Qu",
+      "Amrith Setlur",
+      "Shibo Hao",
+      "Varad Pimpalkhute",
+      "Tongtong Liang",
+      "Feng Yao",
+      "Zhengzhong Liu",
+      "Eric Xing",
+      "Virginia Smith",
+      "Ruslan Salakhutdinov",
+      "Zhiting Hu",
+      "Taylor Killian",
+      "Aviral Kumar"
+    ],
+    "date": "2026-03-12",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_import": "added from rosinality",
+    "title": "IsoCompute Playbook: Optimally Scaling Sampling Compute for LLM RL",
+    "url": "https://arxiv.org/abs/2603.12151"
+  },
+  "arxiv:2603.18886": {
+    "affiliation_source": "https://openalex.org/W7139961675",
+    "affiliations": [
+      "Carnegie Mellon University",
+      "University of California, Los Angeles"
+    ],
+    "authors": [
+      "Pranjal Aggarwal",
+      "Marjan Ghazvininejad",
+      "Seungone Kim",
+      "Ilia Kulikov",
+      "Jack Lanchantin",
+      "Xian Li",
+      "Tianjian Li",
+      "Bo Liu",
+      "Graham Neubig",
+      "Anaelia Ovalle",
+      "Swarnadeep Saha",
+      "Sainbayar Sukhbaatar",
+      "Sean Welleck",
+      "Jason Weston",
+      "Chenxi Whitehouse",
+      "Adina Williams",
+      "Jing Xu",
+      "Ping Yu",
+      "Weizhe Yuan",
+      "Jingyu Zhang",
+      "Wenting Zhao"
+    ],
+    "date": "2026-03-19",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_import": "added from rosinality",
+    "title": "Reasoning over mathematical objects: on-policy reward modeling and test time aggregation",
+    "url": "https://arxiv.org/abs/2603.18886"
+  },
+  "arxiv:2603.21383": {
+    "affiliation_source": "https://arxiv.org/pdf/2603.21383",
+    "affiliations": [
+      "NVIDIA",
+      "UC Berkeley"
+    ],
+    "authors": [
+      "Junkeun Yi",
+      "Damon Mosk-Aoyama",
+      "Baihe Huang",
+      "Ritu Gala",
+      "Charles Wang",
+      "Sugam Dipak Devare",
+      "Khushi Bhardwaj",
+      "Abhibha Gupta",
+      "Oleksii Kuchaiev",
+      "Jiantao Jiao",
+      "Jian Zhang",
+      "Venkat Srinivasan"
+    ],
+    "date": "2026-03-22",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_import": "added from rosinality",
+    "title": "PivotRL: High Accuracy Agentic Post-Training at Low Compute Cost",
+    "url": "https://arxiv.org/abs/2603.21383"
+  },
+  "arxiv:2603.22283": {
+    "affiliation_source": "https://arxiv.org/html/2603.22283",
+    "affiliations": [
+      "Massachusetts Institute of Technology",
+      "Adobe"
+    ],
+    "authors": [
+      "Shivam Duggal",
+      "Xingjian Bai",
+      "Zongze Wu",
+      "Richard Zhang",
+      "Eli Shechtman",
+      "Antonio Torralba",
+      "Phillip Isola",
+      "William T. Freeman"
+    ],
+    "date": "2026-03-23",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_import": "added from rosinality",
+    "title": "End-to-End Training for Unified Tokenization and Latent Denoising",
+    "url": "https://arxiv.org/abs/2603.22283"
+  },
+  "arxiv:2604.12002": {
+    "affiliation_source": "https://openalex.org/W7154507714",
+    "affiliations": [
+      "Princeton University",
+      "University of Toronto",
+      "Carnegie Mellon University"
+    ],
+    "authors": [
+      "Yinghui He",
+      "Simran Kaur",
+      "Adithya Bhaskar",
+      "Yongjin Yang",
+      "Jiarui Liu",
+      "Narutatsu Ri",
+      "Liam Fowl",
+      "Abhishek Panigrahi",
+      "Danqi Chen",
+      "Sanjeev Arora"
+    ],
+    "date": "2026-04-13",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_import": "added from rosinality",
+    "title": "Self-Distillation Zero: Self-Revision Turns Binary Rewards into Dense Supervision",
+    "url": "https://arxiv.org/abs/2604.12002"
+  },
+  "arxiv:2604.13977": {
+    "affiliation_source": "https://arxiv.org/pdf/2604.13977",
+    "affiliations": [
+      "Hugging Face",
+      "University of Sheffield",
+      "National Institute of Informatics"
+    ],
+    "authors": [
+      "Joel Niklaus",
+      "Atsuki Yamaguchi",
+      "Michal Štefánik",
+      "Guilherme Penedo",
+      "Hynek Kydlíček",
+      "Elie Bakouch",
+      "Lewis Tunstall",
+      "Edward Emanuel Beeching",
+      "Thibaud Frere",
+      "Colin Raffel",
+      "Leandro von Werra",
+      "Thomas Wolf"
+    ],
+    "date": "2026-04-15",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_import": "added from rosinality",
+    "title": "How Can We Synthesize High-Quality Pretraining Data? A Systematic Study of Prompt Design, Generator Model, and Source Data",
+    "url": "https://arxiv.org/abs/2604.13977"
+  },
+  "arxiv:2605.19407": {
+    "rosinality_comment_url": "https://x.com/rosinality/status/2057012296178688131",
+    "rosinality_import": "exists but now with rosinality comment"
+  },
+  "arxiv:2605.26971": {
+    "rosinality_comment_url": "https://x.com/rosinality/status/2059581561779941409",
+    "rosinality_import": "exists but now with rosinality comment"
+  },
+  "arxiv:2606.06479": {
+    "affiliation_source": "https://arxiv.org/pdf/2606.06479",
+    "affiliations": [
+      "MIT"
+    ],
+    "authors": [
+      "Akarsh Kumar",
+      "Phillip Isola"
+    ],
+    "date": "2026-06-04",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_comment_url": "https://x.com/rosinality/status/2062790787230736825",
+    "rosinality_import": "added from rosinality",
+    "title": "Pretraining Recurrent Networks without Recurrence",
+    "url": "https://arxiv.org/abs/2606.06479"
+  },
+  "arxiv:2606.18246": {
+    "rosinality_comment_url": "https://x.com/rosinality/status/2067161320164581394",
+    "rosinality_import": "exists but now with rosinality comment"
+  },
+  "arxiv:2606.24020": {
+    "affiliation_source": "https://openalex.org/W7165785310",
+    "affiliations": [
+      "Microsoft",
+      "Microsoft Research"
+    ],
+    "authors": [
+      "Yuchen Zeng",
+      "Dimitris Papailiopoulos"
+    ],
+    "date": "2026-06-22",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_comment_url": "https://x.com/rosinality/status/2069667167943995737",
+    "rosinality_import": "added from rosinality",
+    "title": "You Don't Need to Run Every Eval",
+    "url": "https://arxiv.org/abs/2606.24020"
+  },
+  "arxiv:2606.24998": {
+    "affiliation_source": "https://openalex.org/W7165876075",
+    "affiliations": [
+      "Stanford University",
+      "Tel Aviv University"
+    ],
+    "authors": [
+      "Jessica Chudnovsky",
+      "Joshua Kazdan",
+      "Noam Levi",
+      "Rylan Schaeffer",
+      "Yegor Denisov-Blanch",
+      "Bo He",
+      "Mehmet Donmez",
+      "Sanmi Koyejo",
+      "David Donoho"
+    ],
+    "date": "2026-06-23",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_comment_url": "https://x.com/rosinality/status/2070105667818373173",
+    "rosinality_import": "added from rosinality",
+    "title": "Internal Data Repetition Destroys Language Models",
+    "url": "https://arxiv.org/abs/2606.24998"
+  },
+  "arxiv:2606.30406": {
+    "rosinality_comment_url": "https://x.com/rosinality/status/2071879824071622882",
+    "rosinality_import": "exists but now with rosinality comment"
+  },
+  "arxiv:2607.04751": {
+    "affiliation_source": "https://arxiv.org/pdf/2607.04751",
+    "affiliations": [
+      "The Hong Kong University of Science and Technology (Guangzhou)",
+      "The Hong Kong University of Science and Technology",
+      "Shanghai Xingyunzhili Artificial Intelligence Institute"
+    ],
+    "authors": [
+      "Zhengpeng Xie",
+      "Li Lyna Zhang",
+      "Zeke Xie",
+      "Mao Yang"
+    ],
+    "date": "2026-07-06",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_comment_url": "https://x.com/rosinality/status/2074450708837879915",
+    "rosinality_import": "added from rosinality",
+    "title": "Trust Region Policy Distillation",
+    "url": "https://arxiv.org/abs/2607.04751"
+  },
+  "arxiv:2607.05184": {
+    "affiliation_source": "https://openalex.org/W7167642481",
+    "affiliations": [
+      "Princeton University"
+    ],
+    "authors": [
+      "Simran Kaur",
+      "Narutatsu Ri",
+      "Yinghui He",
+      "Liam Fowl",
+      "Sanjeev Arora"
+    ],
+    "date": "2026-07-06",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_comment_url": "https://x.com/rosinality/status/2074461512014405812",
+    "rosinality_import": "added from rosinality",
+    "title": "Rethinking On-Policy Self-Distillation for Thinking Models",
+    "url": "https://arxiv.org/abs/2607.05184"
+  },
+  "arxiv:2607.09024": {
+    "affiliation_source": "https://arxiv.org/html/2607.09024",
+    "affiliations": [
+      "Google DeepMind",
+      "University of Toronto",
+      "University College London",
+      "University of Oxford",
+      "MIT",
+      "Lund University"
+    ],
+    "authors": [
+      "Letian Wang",
+      "Chuhan Zhang",
+      "Rishabh Kabra",
+      "Jasper Uijlings",
+      "Steven Waslander",
+      "Andrew Zisserman",
+      "Joao Carreira",
+      "Kaiming He",
+      "Misha Andriluka",
+      "Eduard Gabriel Bazavan",
+      "Andrei Zanfir",
+      "Cristian Sminchisescu"
+    ],
+    "date": "2026-07-10",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_comment_url": "https://x.com/rosinality/status/2076576380041527435",
+    "rosinality_import": "added from rosinality",
+    "title": "Video Generation Models are General-Purpose Vision Learners",
+    "url": "https://arxiv.org/abs/2607.09024"
+  },
+  "arxiv:2607.11052": {
+    "affiliation_source": "https://arxiv.org/html/2607.11052",
+    "affiliations": [
+      "MIT CSAIL",
+      "Microsoft Research",
+      "Harvard University"
+    ],
+    "authors": [
+      "Kimia Hamidieh",
+      "Lester Mackey",
+      "David Alvarez-Melis"
+    ],
+    "date": "2026-07-13",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_comment_url": "https://x.com/rosinality/status/2076988387630743559",
+    "rosinality_import": "added from rosinality",
+    "title": "Domain-Aware Scaling Laws Uncover Data Synergy",
+    "url": "https://arxiv.org/abs/2607.11052"
+  },
+  "arxiv:2608.01284": {
+    "affiliation_source": "https://arxiv.org/html/2608.01284",
+    "affiliations": [
+      "NVIDIA"
+    ],
+    "authors": [
+      "Ilya Loshchilov",
+      "Boris Ginsburg"
+    ],
+    "date": "2026-08-02",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_comment_url": "https://x.com/rosinality/status/2084535924986167520",
+    "rosinality_import": "added from rosinality",
+    "title": "Training nGPT",
+    "url": "https://arxiv.org/abs/2608.01284"
+  },
+  "arxiv:2608.01662": {
+    "affiliation_source": "https://arxiv.org/pdf/2608.01662",
+    "affiliations": [
+      "Meituan LongCat Team"
+    ],
+    "authors": [
+      "Wen Zan",
+      "Jiaqi Zhang",
+      "Jianchao Tan",
+      "Hong Liu",
+      "Cunguang Wang",
+      "Xiang Li",
+      "Duyue Ma",
+      "Guanyu Wu",
+      "Yifan Lu",
+      "Fengcun Li",
+      "Yerui Sun",
+      "Peng Pei",
+      "Yuchen Xie",
+      "Xunliang Cai"
+    ],
+    "date": "2026-08-03",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_comment_url": "https://x.com/rosinality/status/2084546415263350805",
+    "rosinality_import": "added from rosinality",
+    "title": "LongCat Sparse Attention: Taming the Lightning via Streaming-aware Hierarchical Cross-Layer Indexing",
+    "url": "https://arxiv.org/abs/2608.01662"
+  },
+  "arxiv:2608.02352": {
+    "affiliation_source": "https://arxiv.org/pdf/2608.02352",
+    "affiliations": [
+      "Qwen"
+    ],
+    "authors": [
+      "Dunjie Lu",
+      "Shuai Bai",
+      "Tianyi Bai",
+      "Sicheng Fan",
+      "Chang Gao",
+      "Jian Guan",
+      "Feng Hu",
+      "Mianqiu Huang",
+      "Xingyang Huang",
+      "Yizhen Jiang",
+      "Yuheng Jing",
+      "Dehui Kong",
+      "Ning Li",
+      "Dayiheng Liu",
+      "Shixuan Liu",
+      "Zheng Liu",
+      "Que Shen",
+      "Bowen Wang",
+      "Junli Wang",
+      "Chencan Wu",
+      "Rui Xie",
+      "Tianbao Xie",
+      "Zhihui Xie",
+      "Haiyang Xu",
+      "An Yang",
+      "Tao Yu",
+      "Wenzhen Yuan",
+      "Xi Zhang",
+      "Zhenru Zhang",
+      "Mingkang Zhu",
+      "Zhaoqing Zhu",
+      "Yizhong Cao",
+      "Kai Dang",
+      "Binyuan Hui",
+      "Kaixin Li",
+      "Junyang Lin",
+      "Haiquan Wang",
+      "Zekun Wang",
+      "Yiheng Xu",
+      "Fan Yan",
+      "Mengqi Yuan",
+      "Danyang Zhang",
+      "Jiajun Zhang",
+      "Zhipeng Zhang",
+      "Fan Zhou",
+      "Fan Zhou"
+    ],
+    "date": "2026-08-03",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_comment_url": "https://x.com/rosinality/status/2084567675775209864",
+    "rosinality_import": "added from rosinality",
+    "title": "Qwen-CUA: Native Computer Use for (almost) Everything",
+    "url": "https://arxiv.org/abs/2608.02352"
+  },
+  "arxiv:2608.11669": {
+    "affiliation_source": "https://openalex.org/W7202353701",
+    "affiliations": [
+      "University of Arizona",
+      "Carnegie Mellon University",
+      "The University of Texas at Dallas",
+      "University of Pennsylvania"
+    ],
+    "authors": [
+      "Minglai Yang",
+      "Xinyu Guo",
+      "Zhengliang Shi",
+      "Utkarsh Tyagi",
+      "Mian Zhang",
+      "Razvan Dumitru",
+      "Sunjie Hou",
+      "Yunzhong He",
+      "Daniel Yue Zhang",
+      "Dan Roth",
+      "Ying Liu"
+    ],
+    "date": "2026-08-12",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_comment_url": "https://x.com/rosinality/status/2087830638913056770",
+    "rosinality_import": "added from rosinality",
+    "title": "Rubric Dropout: A Simple Way to Mitigate Reward Hacking in Rubric-Based RL",
+    "url": "https://arxiv.org/abs/2608.11669"
+  },
+  "arxiv:2608.11859": {
+    "affiliation_source": "https://arxiv.org/html/2608.11859",
+    "affiliations": [
+      "Meta FAIR",
+      "New York University"
+    ],
+    "authors": [
+      "Nicholas Lourie",
+      "Kyunghyun Cho",
+      "Karen Ullrich",
+      "Sanae Lotfi"
+    ],
+    "date": "2026-08-12",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_comment_url": "https://x.com/rosinality/status/2087795422664204519",
+    "rosinality_import": "added from rosinality",
+    "title": "Small-Scale Experiments: Are We There Yet?",
+    "url": "https://arxiv.org/abs/2608.11859"
+  },
+  "arxiv:2608.19197": {
+    "rosinality_comment_url": "https://x.com/rosinality/status/2090354168108048674",
+    "rosinality_import": "exists but now with rosinality comment"
+  },
+  "arxiv:2608.24814": {
+    "rosinality_comment_url": "https://x.com/rosinality/status/2092508377985257631",
+    "rosinality_import": "exists but now with rosinality comment"
+  },
+  "arxiv:2609.40295": {
+    "affiliation_source": "https://openalex.org/W7215037500",
+    "affiliations": [
+      "University of Maryland, College Park"
+    ],
+    "authors": [
+      "Jenna Russell",
+      "Ben Glickenhaus",
+      "Katherine Thai",
+      "John Wieting",
+      "Mohit Iyyer",
+      "Max Spero",
+      "Bradley Emi"
+    ],
+    "date": "2026-09-30",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_comment_url": "https://x.com/rosinality/status/2105579631361339839",
+    "rosinality_import": "added from rosinality",
+    "title": "How Much Is an AI Token Worth? Scaling Laws for Wild AI-Generated Web Text",
+    "url": "https://arxiv.org/abs/2609.40295"
+  },
+  "arxiv:2610.08975": {
+    "affiliation_source": "https://openalex.org/W7221029311",
+    "affiliations": [
+      "Princeton University",
+      "Stanford University",
+      "University of California San Diego"
+    ],
+    "authors": [
+      "Xingyu Dang",
+      "Kaiyue Wen",
+      "Sadhika Malladi"
+    ],
+    "date": "2026-10-06",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_comment_url": "https://x.com/rosinality/status/2108109629410759015",
+    "rosinality_import": "added from rosinality",
+    "title": "The Best Optimizer Depends on Batch Size",
+    "url": "https://arxiv.org/abs/2610.08975"
+  },
+  "arxiv:2610.15965": {
+    "rosinality_comment_url": "https://x.com/rosinality/status/2110282799496466571",
+    "rosinality_import": "exists but now with rosinality comment"
+  },
+  "arxiv:2610.31642": {
+    "affiliation_source": "https://arxiv.org/html/2610.31642",
+    "affiliations": [
+      "Google DeepMind"
+    ],
+    "authors": [
+      "Jonathan T. Barron",
+      "Dan Gnanapragasam",
+      "Michael Tschannen"
+    ],
+    "date": "2026-10-22",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_comment_url": "https://x.com/rosinality/status/2113584612731482220",
+    "rosinality_import": "added from rosinality",
+    "title": "A Fix for Softmax and Cross-Entropy",
+    "url": "https://arxiv.org/abs/2610.31642"
+  },
+  "arxiv:2610.37842": {
+    "affiliation_source": "https://openalex.org/W7224838683",
+    "affiliations": [
+      "New York University",
+      "Princeton University"
+    ],
+    "authors": [
+      "Ethan Baron",
+      "Shmuel Berman",
+      "Anirudh Satheesh",
+      "Akshay Vegesna",
+      "Samip Dahal",
+      "Andrew Gordon Wilson"
+    ],
+    "date": "2026-10-27",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_comment_url": "https://x.com/rosinality/status/2116114187365564432",
+    "rosinality_import": "added from rosinality",
+    "title": "Improving Data-Constrained Scaling with Hyperparameter Transfer and Ensembling",
+    "url": "https://arxiv.org/abs/2610.37842"
+  },
+  "arxiv:2610.38331": {
+    "affiliation_source": "https://arxiv.org/pdf/2610.38331",
+    "affiliations": [
+      "MIT"
+    ],
+    "authors": [
+      "Jayden Teoh"
+    ],
+    "date": "2026-10-28",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_comment_url": "https://x.com/rosinality/status/2116113172771774495",
+    "rosinality_import": "added from rosinality",
+    "title": "Multi-Token Prediction Done Right",
+    "url": "https://arxiv.org/abs/2610.38331"
+  },
+  "arxiv:2610.40564": {
+    "affiliation_source": "https://openalex.org/W7224933740",
+    "affiliations": [
+      "Carnegie Mellon University",
+      "Johns Hopkins University"
+    ],
+    "authors": [
+      "Yuda Song",
+      "Alvin Zhang",
+      "Fahim Tajwar",
+      "Daman Arora",
+      "Jeff Schneider",
+      "Daniel Khashabi",
+      "Ruslan Salakhutdinov",
+      "J. Andrew Bagnell",
+      "Aarti Singh",
+      "Andrea Zanette"
+    ],
+    "date": "2026-10-29",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_comment_url": "https://x.com/rosinality/status/2116104493456900588",
+    "rosinality_import": "added from rosinality",
+    "title": "Training Foundation Models with a Single Algorithm",
+    "url": "https://arxiv.org/abs/2610.40564"
+  },
+  "arxiv:2610.41073": {
+    "affiliation_source": "https://openalex.org/W7225105217",
+    "affiliations": [
+      "Stanford University"
+    ],
+    "authors": [
+      "Andrew Gao",
+      "William Gao"
+    ],
+    "date": "2026-10-29",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_comment_url": "https://x.com/rosinality/status/2117165216538501149",
+    "rosinality_import": "added from rosinality",
+    "title": "bf16 Rounding Silently Discards Most RL Policy Updates: A Hidden Training-Inference Mismatch and an Unbiased One-Line Fix",
+    "url": "https://arxiv.org/abs/2610.41073"
+  },
+  "arxiv:2611.32039": {
+    "affiliation_source": "https://openalex.org/W7239731927",
+    "affiliations": [
+      "Alibaba Group",
+      "Zhejiang University"
+    ],
+    "authors": [
+      "Xi Lin",
+      "Chengruidong Zhang",
+      "Huiqiang Jiang",
+      "Xiao Li",
+      "Zekun Wang",
+      "Junda Feng",
+      "Yunfei Mao",
+      "Siqi Zhang",
+      "Siyu Wang",
+      "Man Yuan",
+      "Rui Men",
+      "Bo Zheng",
+      "Dayiheng Liu",
+      "Bohan Zhuang",
+      "Jianwei Zhang"
+    ],
+    "date": "2026-11-24",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_comment_url": "https://x.com/rosinality/status/2125536082892566909",
+    "rosinality_import": "added from rosinality",
+    "title": "FlashQLA: Efficient Context Parallelism for Gated DeltaNet",
+    "url": "https://arxiv.org/abs/2611.32039"
+  },
+  "arxiv:2611.32057": {
+    "affiliation_source": "https://arxiv.org/pdf/2611.32057",
+    "affiliations": [
+      "NVIDIA"
+    ],
+    "authors": [
+      "Shiqing Fan",
+      "Deepak Narayanan",
+      "Jimmy Zhang",
+      "Jiangfei Duan",
+      "Prajwal Singhania",
+      "Haoran Zhang",
+      "Wanying Wang",
+      "Philip Monk",
+      "Xuwen Chen",
+      "Liangyu Zhao",
+      "Jared Casper",
+      "Jun Yang",
+      "Mohammad Shoeybi",
+      "Bryan Catanzaro",
+      "Vijay Anand Korthikanti"
+    ],
+    "date": "2026-11-24",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_comment_url": "https://x.com/rosinality/status/2130647756310253875",
+    "rosinality_import": "added from rosinality",
+    "title": "Generalized Tensor Parallelism: Powering Trillion-Parameter LLM Training at 10+ EFLOP/s",
+    "url": "https://arxiv.org/abs/2611.32057"
+  },
+  "arxiv:2611.35517": {
+    "affiliation_source": "https://arxiv.org/html/2611.35517",
+    "affiliations": [
+      "Meta FAIR"
+    ],
+    "authors": [
+      "Zhiqi Bu",
+      "Junlin Han",
+      "Zeyuan Allen-Zhu",
+      "Ashok Cutkosky",
+      "Aaron Defazio",
+      "Mike Lewis",
+      "Lin Xiao"
+    ],
+    "date": "2026-11-26",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_comment_url": "https://x.com/rosinality/status/2127334513638334894",
+    "rosinality_import": "added from rosinality",
+    "title": "Universal scaling law",
+    "url": "https://arxiv.org/abs/2611.35517"
+  },
+  "arxiv:2612.07395": {
+    "rosinality_comment_url": "https://x.com/rosinality/status/2129885206026834210",
+    "rosinality_import": "exists but now with rosinality comment"
+  },
+  "arxiv:2612.11363": {
+    "affiliation_source": "https://openalex.org/W7248859190",
+    "affiliations": [
+      "Chinese University of Hong Kong",
+      "Tencent",
+      "Shanghai Artificial Intelligence Laboratory",
+      "Tsinghua University",
+      "Fudan University",
+      "Peking University",
+      "University of Illinois Urbana-Champaign",
+      "Nanyang Technological University"
+    ],
+    "authors": [
+      "Han Song",
+      "Zhilin Wang",
+      "Xinshuai Guo",
+      "Zhiting Zhou",
+      "Zhiyang Liang",
+      "Yafu Li",
+      "Shunkai Zhang",
+      "Dolly Deng",
+      "Rongyuan Lin",
+      "Bo Li",
+      "Junjie Wu",
+      "Suncong Zheng",
+      "Songtao Lu",
+      "Yu Cheng"
+    ],
+    "date": "2026-12-07",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_comment_url": "https://x.com/rosinality/status/2130248865639264302",
+    "rosinality_import": "added from rosinality",
+    "title": "Successful Trajectories Are Not Enough: Understanding Model-Dependent RL in Compositional Reasoning",
+    "url": "https://arxiv.org/abs/2612.11363"
+  },
+  "arxiv:2612.26601": {
+    "affiliation_source": "https://openalex.org/W7252686080",
+    "affiliations": [
+      "University of Cambridge",
+      "École Polytechnique Fédérale de Lausanne",
+      "Imperial College London"
+    ],
+    "authors": [
+      "Benjamin Minixhofer",
+      "Clara Meister",
+      "Omer Goldman",
+      "Anna Korhonen",
+      "Edoardo M. Ponti"
+    ],
+    "date": "2026-12-16",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_comment_url": "https://x.com/rosinality/status/2133515302642012296",
+    "rosinality_import": "added from rosinality",
+    "title": "Implicit Neural Tokenizers",
+    "url": "https://arxiv.org/abs/2612.26601"
+  },
+  "arxiv:2612.36000": {
+    "rosinality_comment_url": "https://x.com/rosinality/status/2135682902968930484",
+    "rosinality_import": "exists but now with rosinality comment"
+  },
+  "arxiv:2612.39594": {
+    "affiliation_source": "https://arxiv.org/pdf/2612.39594",
+    "affiliations": [
+      "NVIDIA"
+    ],
+    "authors": [
+      "Kazuki Fujii",
+      "Hayate Iso",
+      "Yueying Li",
+      "Pavani Majety",
+      "Pantea Zardoshti",
+      "Zichao Yue",
+      "Shreya Gupta",
+      "Rahul Raman",
+      "Akash Mehra",
+      "Parth Mannan",
+      "Terry Kong",
+      "Jon Barker",
+      "Vitaly Kurin",
+      "Jorge Albericio Latorre",
+      "Preyesh Dalmia",
+      "Jonathan Raiman",
+      "Saurabh Mishra",
+      "Ashwath Aithal",
+      "Mohammad Shoeybi",
+      "Bita Darvish Rouhani"
+    ],
+    "date": "2026-12-23",
+    "kind": "paper",
+    "pick": false,
+    "rosinality_comment_url": "https://x.com/rosinality/status/2136049713506103308",
+    "rosinality_import": "added from rosinality",
+    "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
+    "url": "https://arxiv.org/abs/2612.39594"
+  }
+}

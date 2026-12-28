@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reading notes editor · In Case You Missed It</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz@8..60&amp;display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/css/reading.css">
+  <style>
+    .site-header { color: var(--muted); }
+    .toolbar { position: sticky; z-index: 2; top: 0; background: white; padding: 10px 0; border-bottom: 1px solid var(--rule); }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    input, textarea { border: 1px solid var(--rule); border-radius: 3px; padding: 6px 8px; }
+    input { min-width: 0; flex: 1 1 180px; font-size: 13px; }
+    .filter-buttons .notes-save { background: var(--green); color: white; padding: 6px 10px; }
+    button:disabled { opacity: .5; cursor: default; }
+    #status { margin: 4px 0 0; color: var(--muted); font-size: 12px; }
+    .note-field {
+      display: block; width: 100%; margin: 5px 0 3px; resize: vertical;
+      background: #fff; color: var(--ink); font: 400 14px/1.5 var(--serif);
+    }
+    .note-field::placeholder { color: var(--muted); }
+    .entry { padding-block-end: 10px; }
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to reading notes</a>
+  <header class="site-header wrap">Reading notes editor · Local draft</header>
+  <main id="main" class="wrap">
+    <header class="reading-hero">
+      <h1>In Case You Missed It</h1>
+      <p class="reading-intro">Edit the Markdown in each box, or clear it to drop the note. Saving updates the local draft only.</p>
+    </header>
+    <div class="toolbar">
+      <div class="controls filter-buttons">
+        <input id="search" type="search" placeholder="Find an entry by title" aria-label="Find an entry by title" disabled>
+        <button id="with-notes" type="button" aria-pressed="false" disabled>With notes only</button>
+        <button id="save" class="notes-save" type="button" disabled>Save draft</button>
+      </div>
+      <p id="status" role="status">Loading draft…</p>
+    </div>
+    <p id="no-results" hidden>No entries match these filters.</p>
+    <div id="entries"></div>
+  </main>
+  <script>
+    const search = document.querySelector("#search");
+    const withNotes = document.querySelector("#with-notes");
+    const save = document.querySelector("#save");
+    const status = document.querySelector("#status");
+    const entries = document.querySelector("#entries");
+    const noResults = document.querySelector("#no-results");
+    let preamble, revision;
+    let sections = [];
+    let archived = [];
+    let saving = false;
+    const trimsNewlines = (text) => text.replace(/^\n+|\n+$/g, "");
+    const dirty = () => sections.some(({field, saved}) => field.value !== saved);
+
+    function splitDraft(text) {
+      const headers = [...text.matchAll(/^## .+\n\n<https?:\/\/[^\n>]+>\n<!-- entry: ([^\n]+) -->\n/gm)];
+      if (new Set(headers.map((match) => match[1])).size !== headers.length) {
+        throw new Error("Duplicate entry IDs in the draft.");
+      }
+      return {
+        preamble: text.slice(0, headers[0]?.index ?? text.length),
+        sections: headers.map((match, i) => ({
+          id: match[1],
+          header: match[0],
+          original: text.slice(match.index + match[0].length, headers[i + 1]?.index ?? text.length),
+        })),
+      };
+    }
+
+    function addField(section, card, i) {
+      const link = card.querySelector(".entry-link");
+      link.id = `note-${i}`;
+      const body = card.querySelector(".entry-body");
+      const middleAuthors = body.querySelector(".author-middle");
+      if (middleAuthors) middleAuthors.textContent = `, … +${middleAuthors.dataset.count} more …, `;
+      body.querySelector(".summary, .reading-note")?.remove();
+      const field = document.createElement("textarea");
+      field.className = "note-field";
+      field.setAttribute("aria-labelledby", link.id);
+      field.placeholder = "Add a note…";
+      field.value = trimsNewlines(section.original);
+      field.rows = Math.max(2, Math.min(16, field.value.split("\n").length + 1));
+      body.append(field);
+      Object.assign(section, {card, field, saved: field.value});
+    }
+
+    function renderLayout(html) {
+      const template = document.createElement("template");
+      template.innerHTML = html;
+      const collections = [...template.content.querySelectorAll(".collection:not(#blogs)")];
+      const cards = collections.flatMap((collection) => [...collection.querySelectorAll(".entry")]);
+      if (cards.length !== sections.length || cards.some((card, i) =>
+        card.querySelector(".entry-link")?.getAttribute("href") !== sections[i].url
+      )) throw new Error("The reading list changed. Reload to get the latest layout.");
+      cards.forEach((card, i) => addField(sections[i], card, i));
+      entries.replaceChildren(...collections);
+    }
+
+    async function load() {
+      try {
+        const responses = await Promise.all(["/draft", "/entries", "/site-layout"].map((url) => fetch(url)));
+        for (const response of responses) {
+          if (!response.ok) throw new Error(await response.text());
+        }
+        const [draftResponse, listResponse, layoutResponse] = responses;
+        revision = draftResponse.headers.get("ETag");
+        const draft = splitDraft((await draftResponse.text()).replace(/\r\n/g, "\n"));
+        preamble = draft.preamble;
+        const byId = new Map(draft.sections.map((section) => [section.id, section]));
+        const readingList = await listResponse.json();
+        sections = readingList.map(({id, title, url}) => {
+          const existing = byId.get(id);
+          byId.delete(id);
+          return {title, url, ...existing, header: `## ${title}\n\n<${url}>\n<!-- entry: ${id} -->\n`,
+            original: existing?.original ?? "\n"};
+        });
+        archived = [...byId.values()];
+        renderLayout(await layoutResponse.text());
+        search.disabled = withNotes.disabled = false;
+        updateFilters();
+        status.textContent = `${sections.length} entries in site order`;
+      } catch (error) {
+        status.textContent = `Couldn’t load the draft: ${error.message}`;
+      }
+    }
+
+    function putDraft(etag, draftPreamble, bodies, draftArchive) {
+      const blocks = [
+        draftPreamble,
+        ...sections.map(({header}, i) => header + bodies[i]),
+        ...draftArchive.map(({header, original}) => header + original),
+      ];
+      const body = blocks.map((block) => block ? block.replace(/\n*$/, "\n\n") : "").join("");
+      return fetch("/draft", {method: "PUT", headers: {"If-Match": etag}, body});
+    }
+
+    function mergeDraft(latest, values) {
+      const byId = new Map(latest.sections.map((section) => [section.id, section]));
+      const conflicts = [];
+      const bodies = sections.map(({id, title, saved}, i) => {
+        const onDisk = byId.get(id)?.original ?? "\n";
+        byId.delete(id);
+        const edited = trimsNewlines(values[i]);
+        const diskValue = trimsNewlines(onDisk);
+        if (edited === saved || edited === diskValue) return onDisk;
+        if (diskValue !== saved) conflicts.push(title);
+        return `\n${edited}\n`;
+      });
+      return {bodies, archived: [...byId.values()], conflicts};
+    }
+
+    async function saveDraft() {
+      if (saving || !dirty()) return;
+      saving = save.disabled = true;
+      status.textContent = "Saving…";
+      const values = sections.map(({field}) => field.value);
+      sections.forEach(({field}) => { field.readOnly = true; });
+      let nextPreamble = preamble, nextArchive = archived;
+      let bodies = sections.map(({saved, original}, i) =>
+        saved === values[i] ? original : `\n${trimsNewlines(values[i])}\n`
+      );
+      let merged = false;
+      try {
+        let response = await putDraft(revision, nextPreamble, bodies, nextArchive);
+        if (response.status === 412) {
+          const backup = await response.text();
+          const fresh = await fetch("/draft");
+          if (!fresh.ok || !fresh.headers.get("ETag")) throw new Error(backup);
+          const latest = splitDraft((await fresh.text()).replace(/\r\n/g, "\n"));
+          const result = mergeDraft(latest, values);
+          if (result.conflicts.length) {
+            throw new Error(`The same notes changed on disk: ${result.conflicts.join(", ")}. ${backup}`);
+          }
+          nextPreamble = latest.preamble;
+          nextArchive = result.archived;
+          bodies = result.bodies;
+          response = await putDraft(fresh.headers.get("ETag"), nextPreamble, bodies, nextArchive);
+          merged = true;
+        }
+        if (!response.ok) throw new Error(await response.text());
+        revision = response.headers.get("ETag");
+        preamble = nextPreamble;
+        archived = nextArchive;
+        sections.forEach((section, i) => {
+          section.saved = trimsNewlines(bodies[i]);
+          section.original = bodies[i];
+          if (section.field.value === values[i] && section.field.value !== section.saved) {
+            section.field.value = section.saved;
+          }
+        });
+        status.textContent = dirty() ? "Saved. You have newer unsaved edits."
+          : merged ? "Saved and kept the other changes from disk." : "Saved to notes-draft.md.";
+      } catch (error) {
+        status.textContent = `Couldn’t save: ${error.message}`;
+      } finally {
+        sections.forEach(({field}) => { field.readOnly = false; });
+        saving = false;
+        save.disabled = !dirty();
+      }
+    }
+
+    entries.addEventListener("input", () => {
+      save.disabled = saving || !dirty();
+      if (!saving) status.textContent = dirty() ? "Unsaved edits" : "No unsaved edits";
+    });
+    function updateFilters() {
+      const query = search.value.trim().toLowerCase();
+      const onlyWithNotes = withNotes.getAttribute("aria-pressed") === "true";
+      for (const {title, card, field} of sections) {
+        card.hidden = !title.toLowerCase().includes(query) || (onlyWithNotes && !field.value.trim());
+      }
+      for (const month of entries.querySelectorAll(".month")) month.hidden = !month.querySelector(".entry:not([hidden])");
+      for (const collection of entries.querySelectorAll(".collection")) collection.hidden = !collection.querySelector(".month:not([hidden])");
+      noResults.hidden = sections.some(({card}) => !card.hidden);
+    }
+
+    search.addEventListener("input", updateFilters);
+    entries.addEventListener("change", updateFilters);
+    withNotes.addEventListener("click", () => {
+      withNotes.setAttribute("aria-pressed", String(withNotes.getAttribute("aria-pressed") !== "true"));
+      updateFilters();
+    });
+    save.addEventListener("click", saveDraft);
+    window.addEventListener("beforeunload", (event) => {
+      if (dirty()) {
+        event.preventDefault();
+        event.returnValue = true;
+      }
+    });
+    load();
+  </script>
+</body>
+</html>

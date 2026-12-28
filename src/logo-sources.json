@@ -1,0 +1,678 @@
+{
+  "Baidu Research": {
+    "asset": "img/logos/baidu.png",
+    "source": "https://www.baidu.com/favicon.ico"
+  },
+  "Chinese University of Hong Kong": {
+    "asset": "img/logos/cuhk.png",
+    "source": "https://www.cuhk.edu.hk/sites/default/files/favicon-96x96_3.png"
+  },
+  "ELLIS Institute Tübingen": {
+    "asset": "img/logos/ellis-tuebingen.png",
+    "source": "https://tue.ellis.eu/assets/fav-a67817c6e498ff813c1d49ef99780dbf6c2c0256009d84c09f38dc72613f0771.png"
+  },
+  "Genmo": {
+    "asset": "img/logos/genmo.png",
+    "source": "https://www.genmo.ai/favicon.ico"
+  },
+  "Georgia Tech": {
+    "asset": "img/logos/georgia-tech.png",
+    "source": "https://www.gatech.edu/themes/custom/gatech/favicon.ico"
+  },
+  "HKUST (Guangzhou)": {
+    "asset": "img/logos/hkust-gz.png",
+    "source": "https://github.com/zhoujun-ye/zhoujun-ye.github.io/blob/HEAD/images/universities/hkust-gz-seal.png"
+  },
+  "Harvey": {
+    "asset": "img/logos/harvey.png",
+    "source": "https://www.harvey.ai/icons/brand-favicon.png"
+  },
+  "Huazhong University of Science and Technology": {
+    "asset": "img/logos/hust.png",
+    "source": "https://cdn.unilogo.cn/previews/CU-42-41-010487/emblem-001/thumb-400.webp"
+  },
+  "MATS Research": {
+    "asset": "img/logos/mats.png",
+    "source": "https://cdn.prod.website-files.com/6909901117f6b8d83783ca29/690f9d5d84c6852815a8b073_mats%20logo%20mark%20256.png"
+  },
+  "METR": {
+    "asset": "img/logos/metr.png",
+    "source": "https://metr.org/assets/images/favicon/apple-touch-icon.png"
+  },
+  "Meituan LongCat Team": {
+    "asset": "img/logos/longcat.png",
+    "source": "https://s3plus.meituan.net/aigc-media-resources/longcat/yeqian-logo.svg"
+  },
+  "Peking University": {
+    "asset": "img/logos/pku.png",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Peking_University_seal.svg"
+  },
+  "Shanghai Jiao Tong University": {
+    "asset": "img/logos/sjtu.png",
+    "source": "https://github.com/weijianwen/SJTU-logo-banner/blob/master/SJTU_LOGO/PNG/sjtulogored.png"
+  },
+  "Surge AI": {
+    "asset": "img/logos/surge-ai.png",
+    "source": "https://cdn.prod.website-files.com/68dc970bd6e945ea3fb0f426/6a5b7e196502d0e9dd4580fa_surge-favicon.png"
+  },
+  "The University of Hong Kong": {
+    "asset": "img/logos/hku.png",
+    "source": "https://www.hku.hk/etc.clientlibs/hkucms/clientlibs/clientlib-site/resources/icon-192x192.png"
+  },
+  "University of Arizona": {
+    "asset": "img/logos/arizona.png",
+    "source": "https://www.arizona.edu/themes/custom/www_barrio/favicon.ico"
+  },
+  "University of British Columbia": {
+    "asset": "img/logos/ubc.png",
+    "source": "https://cdn.ubc.ca/clf/7.0.5/img/touch-icon-iphone-retina.png"
+  },
+  "University of Chicago": {
+    "asset": "img/logos/uchicago.png",
+    "source": "https://www.uchicago.edu/dist/intranet/favicon.ico"
+  },
+  "University of Maryland, College Park": {
+    "asset": "img/logos/umd.png",
+    "source": "https://umd.edu/default/static/icons/apple-touch-icon.png"
+  },
+  "University of Melbourne": {
+    "asset": "img/logos/unimelb.png",
+    "source": "https://dds-gen3.web.unimelb.edu.au/v15.15.0/assets/apple-touch-icon.png"
+  },
+  "University of Oxford": {
+    "asset": "img/logos/oxford.png",
+    "source": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://ox.ac.uk&size=128"
+  },
+  "University of Southern California": {
+    "asset": "img/logos/usc.png",
+    "source": "https://www.usc.edu/wp-content/uploads/2025/11/cropped-usc_512x512-Android@1x-192x192.png"
+  },
+  "University of Tübingen": {
+    "asset": "img/logos/uni-tuebingen.png",
+    "source": "https://uni-tuebingen.de/_assets/7d66ab3e4599366251c5af46f0e770b9/Images/Favicons/apple-touch-icon.png"
+  },
+  "University of Virginia": {
+    "asset": "img/logos/virginia.png",
+    "source": "https://www.virginia.edu/assets/images/favicon.ico"
+  },
+  "Zhipu AI": {
+    "asset": "img/logos/zhipu.png",
+    "source": "https://z-cdn.chatglm.cn/z-ai/static/logo.svg"
+  },
+  "Adobe": {
+    "asset": "img/logos/adobe.png",
+    "source": "https://www.adobe.com/favicon.ico"
+  },
+  "Twitch": {
+    "asset": "img/logos/twitch.png",
+    "source": "https://www.twitch.tv/favicon.ico"
+  },
+  "University of Pennsylvania": {
+    "asset": "img/logos/upenn.png",
+    "source": "https://www.upenn.edu/themes/custom/penn_global/assets/img/simplified-shield.ico"
+  },
+  "ByteDance Seed": {
+    "asset": "img/logos/bytedance-seed.png",
+    "source": "https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/favicon_1/favicon.ico"
+  },
+  "UC San Diego": {
+    "asset": "img/logos/ucsd.png",
+    "source": "https://www.ucsd.edu/favicon.ico"
+  },
+  "Thoughtful Lab": {
+    "asset": "img/logos/thoughtful-lab.png",
+    "source": "https://www.thoughtfullab.com/new/share/apple-touch-icon.png"
+  },
+  "Center for AI Safety": {
+    "asset": "img/logos/cais.png",
+    "source": "https://cdn.prod.website-files.com/63fe96aeda6bea77ac7d3000/69cf08b22029149dfc7085f7_CAIS%20Logomark%20256.png"
+  },
+  "Scale AI": {
+    "asset": "img/logos/scale-ai.png",
+    "source": "https://scale.com/static/global/favicon/v3/apple-touch-icon.png"
+  },
+  "Mila": {
+    "asset": "img/logos/mila.png",
+    "source": "https://mila.quebec/sites/default/themes/mila_v1/apple-touch-icon.png"
+  },
+  "SemiAnalysis": {
+    "asset": "img/logos/semianalysis.png",
+    "source": "https://i0.wp.com/semianalysis.com/wp-content/uploads/2024/11/cropped-Logo2-02-1.png?fit=192%2C192&quality=80&ssl=1"
+  },
+  "Alibaba": {
+    "asset": "img/logos/alibaba.png",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/41/Alibaba_en_logo.svg"
+  },
+  "Cognition": {
+    "asset": "img/logos/cognition.png",
+    "source": "https://cognition.com/icon.svg?icon.3dp9d-eigztrd.svg"
+  },
+  "DatologyAI": {
+    "asset": "img/logos/datologyai.png",
+    "source": "https://www.datologyai.com/favicon-256x256.png"
+  },
+  "Mercor": {
+    "asset": "img/logos/mercor.png",
+    "source": "https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/mercor/default.svg"
+  },
+  "MiMo": {
+    "asset": "img/logos/mimo.png",
+    "source": "https://cdn.cnbj1.fds.api.mi-img.com/aife/mimo-blog-fe/doc_build/mimo.ico"
+  },
+  "Pangram": {
+    "asset": "img/logos/pangram.png",
+    "source": "https://www.pangram.com/favicon.svg"
+  },
+  "Periodic": {
+    "asset": "img/logos/periodic.png",
+    "source": "https://framerusercontent.com/images/YQP9pmvqJp9zbLVAiY4KdsHfIs.png"
+  },
+  "Qwen": {
+    "asset": "img/logos/qwen.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/qwen-color.svg"
+  },
+  "Recursive": {
+    "asset": "img/logos/recursive.png",
+    "source": "https://framerusercontent.com/images/bYF8NqVlBBdIoQc0PwLZFokYcmc.png"
+  },
+  "Tencent": {
+    "asset": "img/logos/tencent.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/tencent-color.svg"
+  },
+  "Vals AI": {
+    "asset": "img/logos/vals-ai.png",
+    "source": "https://www.vals.ai/favicon-light.svg"
+  },
+  "Ai2": {
+    "asset": "img/logos/ai2.png",
+    "source": "https://allenai.org/favicon.ico"
+  },
+  "Anthropic": {
+    "asset": "img/logos/anthropic.png",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/anthropic.svg"
+  },
+  "Carnegie Mellon University": {
+    "asset": "img/logos/cmu.png",
+    "source": "https://live-cmu-brand.pantheonsite.io/sites/default/files/cmu-brand-files/images/lettermark_0.png"
+  },
+  "Cerebras Systems": {
+    "asset": "img/logos/cerebras.png",
+    "source": "https://cdn.sanity.io/images/e4qjo92p/production/e7a55ae5ab7e2c4fdfd4e66a51f628d1f2f44207-967x967.png?w=512&h=512&fit=max&auto=format"
+  },
+  "Columbia University": {
+    "asset": "img/logos/columbia.png",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/1/10/Columbia_University_1754.svg"
+  },
+  "Cornell University": {
+    "asset": "img/logos/cornell.png",
+    "source": "https://www.cornell.edu/favicon.svg"
+  },
+  "Cursor": {
+    "asset": "img/logos/cursor.png",
+    "source": "https://cursor.com/marketing-static/favicon-light.svg"
+  },
+  "DeepSeek": {
+    "asset": "img/logos/deepseek.png",
+    "source": "https://www.deepseek.com/favicon.ico"
+  },
+  "Engram": {
+    "asset": "img/logos/engram.png",
+    "source": "https://engram.com/icon.svg"
+  },
+  "EPFL": {
+    "asset": "img/logos/epfl.png",
+    "source": "https://www.epfl.ch/wp-content/themes/wp-theme-2018/assets/favicons/favicon-96.png"
+  },
+  "ETH Zürich": {
+    "asset": "img/logos/eth.png",
+    "source": "https://ethz.ch/etc/designs/ethz/img/icons/ETH-APP-Icons-Theme-white/192-xxxhpdi.png"
+  },
+  "Google DeepMind": {
+    "asset": "img/logos/deepmind.png",
+    "source": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/icons/google_deepmind_48dp.svg"
+  },
+  "Google Research": {
+    "asset": "img/logos/google.png",
+    "source": "https://www.gstatic.com/images/branding/googleg_gradient/1x/googleg_gradient_standard_20dp.png"
+  },
+  "Harvard University": {
+    "asset": "img/logos/harvard.png",
+    "source": "https://www.harvard.edu/wp-content/uploads/2020/10/cropped-logo-branding-compressed.png?w=192"
+  },
+  "humans&": {
+    "asset": "img/logos/humansand.png",
+    "source": "https://humansand.ai/favicon-48.png"
+  },
+  "Hugging Face": {
+    "asset": "img/logos/hugging-face.png",
+    "source": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg"
+  },
+  "MIT": {
+    "asset": "img/logos/mit.png",
+    "source": "https://www.mit.edu/themes/mit/assets/favicon/favicon.svg"
+  },
+  "Meta FAIR": {
+    "asset": "img/logos/meta.png",
+    "source": "https://static.xx.fbcdn.net/rsrc.php/yf/r/-7pQO6hUGK_.svg"
+  },
+  "Microsoft": {
+    "asset": "img/logos/microsoft.png",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg"
+  },
+  "MiniMax": {
+    "asset": "img/logos/minimax.png",
+    "source": "https://www.minimax.io/favicon.ico"
+  },
+  "Moonshot AI": {
+    "asset": "img/logos/moonshot.png",
+    "source": "https://www.kimi.com/favicon-light.ico"
+  },
+  "NVIDIA": {
+    "asset": "img/logos/nvidia.png",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/nvidia.svg"
+  },
+  "Noeri": {
+    "asset": "img/logos/noeri.png",
+    "source": "https://www.noeri.ai/brand/favicon-v3/favicon-180.png"
+  },
+  "NYU": {
+    "asset": "img/logos/nyu.png",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/66/Nyu_stacked_color.svg"
+  },
+  "OpenAI": {
+    "asset": "img/logos/openai.png",
+    "source": "https://cdn.openai.com/brand/OpenAI-Logos-2025.zip"
+  },
+  "Open Athena": {
+    "asset": "img/logos/open-athena.png",
+    "source": "https://openathena.ai/assets/images/apple-touch-icon.png"
+  },
+  "OpenRouter": {
+    "asset": "img/logos/openrouter.png",
+    "source": "https://openrouter.ai/favicon/glyph.png"
+  },
+  "Physical Intelligence": {
+    "asset": "img/logos/physical-intelligence.png",
+    "source": "https://www.google.com/s2/favicons?domain=pi.website&sz=128"
+  },
+  "Prime Intellect": {
+    "asset": "img/logos/prime-intellect.png",
+    "source": "https://www.primeintellect.ai/favicon.ico"
+  },
+  "Princeton University": {
+    "asset": "img/logos/princeton.png",
+    "source": "https://www.princeton.edu/favicon.ico"
+  },
+  "Reflection AI": {
+    "asset": "img/logos/reflection.png",
+    "source": "https://reflection.ai/icon1.png"
+  },
+  "Stanford University": {
+    "asset": "img/logos/stanford.png",
+    "source": "https://www.stanford.edu/favicon.ico"
+  },
+  "Thinking Machines Lab": {
+    "asset": "img/logos/thinking-machines.png",
+    "source": "https://thinkingmachines.ai/images/favicon-32x32.png"
+  },
+  "Together AI": {
+    "asset": "img/logos/together.png",
+    "source": "https://cdn.prod.website-files.com/69654e88dce9154b5f1206dd/69a59cff65ed0f267dd2fbe8_touchicon.png"
+  },
+  "Tsinghua University": {
+    "asset": "img/logos/tsinghua.png",
+    "source": "https://www.tsinghua.edu.cn/favicon.ico"
+  },
+  "UC Berkeley": {
+    "asset": "img/logos/berkeley.png",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Seal_of_University_of_California%2C_Berkeley.svg"
+  },
+  "University of Cambridge": {
+    "asset": "img/logos/cambridge.png",
+    "source": "https://www.cam.ac.uk/themes/upstream/cambridge_theme/favicon.ico"
+  },
+  "University of Toronto": {
+    "asset": "img/logos/toronto.png",
+    "source": "https://www.utoronto.ca/themes/custom/bootstrap_uoft/images/favicons/favicon.ico"
+  },
+  "University of Washington": {
+    "asset": "img/logos/uw.png",
+    "source": "https://cdn.uw.edu/wp-content/uploads/sites/230/2023/11/02134808/W-Logo_Purple_Hex.png"
+  },
+  "World Labs": {
+    "asset": "img/logos/world-labs.png",
+    "source": "https://worldlabs.ai/icon.svg?c2d73e0ba1b9eccd"
+  },
+  "Xiaomi": {
+    "asset": "img/logos/xiaomi.png",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/xiaomi.svg"
+  },
+  "Adobe Systems": {
+    "asset": "img/logos/adobe.png",
+    "source": "https://www.adobe.com/favicon.ico"
+  },
+  "Amazon": {
+    "asset": "img/logos/rosinality-amazon.png",
+    "source": "https://www.aboutamazon.com/_next/static/media/apple-touch-icon.706b1b87.png"
+  },
+  "Ant Group": {
+    "asset": "img/logos/rosinality-ant-group.png",
+    "source": "https://avatars.githubusercontent.com/u/37703784?v=4"
+  },
+  "Anthropic Fellows Program": {
+    "asset": "img/logos/anthropic.png",
+    "source": "https://cdn.jsdelivr.net/npm/simple-icons@16.41.0/icons/anthropic.svg"
+  },
+  "Apple": {
+    "asset": "img/logos/rosinality-apple.png",
+    "source": "https://www.apple.com/favicon.ico"
+  },
+  "Arizona State University": {
+    "asset": "img/logos/rosinality-asu.png",
+    "source": "https://www.asu.edu/themes/custom/asu_edu/favicon.ico"
+  },
+  "Baidu": {
+    "asset": "img/logos/baidu.png",
+    "source": "https://www.baidu.com/favicon.ico"
+  },
+  "Beihang University": {
+    "asset": "img/logos/rosinality-beihang.png",
+    "source": "https://ev.buaa.edu.cn/image/logo364.png"
+  },
+  "Beijing Jiaotong University": {
+    "asset": "img/logos/rosinality-bjtu.png",
+    "source": "https://www.bjtu.edu.cn/images/img2019/favicon.ico"
+  },
+  "ByteDance": {
+    "asset": "img/logos/rosinality-bytedance.png",
+    "source": "https://lf3-static.bytednsdoc.com/obj/eden-cn/shjpmmv_ljuhklafi/ljhwZthlaukjlkulzlp/images/Pn04bTfD5oKbB3x1NFLcQ3Bxn1b-20261029135132-20261029150506.png"
+  },
+  "Chinese Academy of Sciences": {
+    "asset": "img/logos/rosinality-cas.png",
+    "source": "https://www.cas.cn/lib/images/favicon.png"
+  },
+  "Chinese University of Hong Kong, Shenzhen": {
+    "asset": "img/logos/rosinality-cuhk-shenzhen.png",
+    "source": "https://www.cuhk.edu.cn/sites/default/files/2020-05/CUSZ-03logo-whier-%5B%E8%BD%AC%E6%8D%A2%5D.png"
+  },
+  "City University of Hong Kong": {
+    "asset": "img/logos/rosinality-cityuhk.png",
+    "source": "https://www.cs.cityu.edu.hk/-/media/project/cityuhk/shared/settings/favicon.ico?rev=76479cdf9a794a2295fe48dedc0753a7"
+  },
+  "Cohere Labs Community": {
+    "asset": "img/logos/rosinality-cohere-labs.png",
+    "source": "https://cohere.com/apple-touch-icon.png"
+  },
+  "Computer Science & Engineering, Michigan State University": {
+    "asset": "img/logos/rosinality-michigan-state.png",
+    "source": "https://engineering.msu.edu/themes/custom/egrbs5/favicon.ico"
+  },
+  "Courant Institute School of Mathematics, Computing, and Data Science": {
+    "asset": "img/logos/nyu.png",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/66/Nyu_stacked_color.svg"
+  },
+  "Falcon LLM Team": {
+    "asset": "img/logos/rosinality-falcon-llm.png",
+    "source": "https://falconllm.tii.ae/safari-pinned-tab.svg"
+  },
+  "Fudan University": {
+    "asset": "img/logos/rosinality-fudan.png",
+    "source": "https://www.fudan.edu.cn/_upload/tpl/00/06/6/template6/images/favicon.ico"
+  },
+  "Hong Kong University of Science and Technology": {
+    "asset": "img/logos/rosinality-hkust.png",
+    "source": "https://hkust.edu.hk/themes/custom/hkust/favicon.ico"
+  },
+  "Institut national de recherche en sciences et technologies du numérique": {
+    "asset": "img/logos/rosinality-inria.png",
+    "source": "https://www.inria-academy.fr/wp-content/uploads/2020/12/favicon-4.ico"
+  },
+  "Institute of Science and Technology Austria": {
+    "asset": "img/logos/rosinality-ista.png",
+    "source": "https://ista.ac.at/wp-content/uploads/2025/07/cropped-ISTA_favicon_green3-192x192.png"
+  },
+  "JD.com": {
+    "asset": "img/logos/rosinality-jd.png",
+    "source": "https://corporate.jd.com/wp-content/themes/flow-child/assets/images/favicon/favicon-192.png"
+  },
+  "Johns Hopkins University": {
+    "asset": "img/logos/rosinality-jhu.png",
+    "source": "https://www.cs.jhu.edu/wp-content/themes/wse/favicons/apple-touch-icon.png"
+  },
+  "JPMorgan Chase & Co": {
+    "asset": "img/logos/rosinality-jpmorgan-chase.png",
+    "source": "https://www.jpmorganchase.com/etc.clientlibs/cws/clientlibs/clientlib-base/resources/jpmc/images/jpmc-favicon-152.png"
+  },
+  "Kakao Corporation": {
+    "asset": "img/logos/rosinality-kakao.png",
+    "source": "https://www.kakaocorp.com/page/favicon.ico"
+  },
+  "King's College London": {
+    "asset": "img/logos/rosinality-kcl.png",
+    "source": "https://www.kcl.ac.uk/SiteElements/2017/images/kcl-logo.svg"
+  },
+  "KlingAI Research": {
+    "asset": "img/logos/rosinality-kling.png",
+    "source": "https://s16-kling.klingai.com/kos/s101/nlav112918/kling-homepage-aio/logo-180x180.png"
+  },
+  "Korea Advanced Institute of Science and Technology": {
+    "asset": "img/logos/rosinality-kaist.png",
+    "source": "https://www.kaist.ac.kr/common/img/apple-touch-icon.png"
+  },
+  "Kuaishou": {
+    "asset": "img/logos/rosinality-kuaishou.png",
+    "source": "https://static.yximgs.com/udata/pkg/EE-PA-PUBLIC/ico/favicon.ico"
+  },
+  "Leibniz University Hannover": {
+    "asset": "img/logos/rosinality-luh.png",
+    "source": "https://www.uni-hannover.de/fileadmin/site-templates/logos/luh_logo_196.png"
+  },
+  "Luma AI": {
+    "asset": "img/logos/rosinality-luma.png",
+    "source": "https://lumalabs.ai/favicons/favicon-black.ico"
+  },
+  "Max Planck Institute for Intelligent Systems": {
+    "asset": "img/logos/rosinality-mpi-is.png",
+    "source": "https://avatars.githubusercontent.com/u/10072690?v=4&s=192"
+  },
+  "MIT-IBM Watson AI Lab": {
+    "asset": "img/logos/rosinality-mit-ibm-watson.png",
+    "source": "https://mitibm.mit.edu/wp-content/themes/ibm-mit/assets/favicon/apple-touch-icon-152x152.png"
+  },
+  "Mohamed bin Zayed University of Artificial Intelligence": {
+    "asset": "img/logos/rosinality-mbzuai.png",
+    "source": "https://raw.githubusercontent.com/mbzuai-nlp/LaMini-LM/main/images/MBZUAI-logo.png"
+  },
+  "Nanjing University": {
+    "asset": "img/logos/rosinality-nanjing.png",
+    "source": "https://www.nju.edu.cn/images/favicon.png"
+  },
+  "National University of Singapore": {
+    "asset": "img/logos/rosinality-nus.png",
+    "source": "https://www.comp.nus.edu.sg/wp-content/uploads/2023/09/cropped-favicon-192x192.png"
+  },
+  "Netflix": {
+    "asset": "img/logos/rosinality-netflix.png",
+    "source": "https://research.netflix.com/favicon.ico"
+  },
+  "Northwestern University": {
+    "asset": "img/logos/rosinality-northwestern.png",
+    "source": "https://common.northwestern.edu/v8/icons/favicon-180.png"
+  },
+  "Ollscoil na Gaillimhe – University of Galway": {
+    "asset": "img/logos/rosinality-galway.png",
+    "source": "https://www.universityofgalway.ie/cdn/images/2022/logo.png"
+  },
+  "Purdue University West Lafayette": {
+    "asset": "img/logos/rosinality-purdue.png",
+    "source": "https://www.purdue.edu/home/wp-content/mu-plugins/boilerup-wp/favicon/favicon-96x96.png"
+  },
+  "Renmin University of China": {
+    "asset": "img/logos/rosinality-renmin.png",
+    "source": "https://en.ruc.edu.cn/att/26.files/images/share_logo.png"
+  },
+  "RISE Research Institutes of Sweden": {
+    "asset": "img/logos/rosinality-rise.png",
+    "source": "https://www.ri.se/favicon.ico"
+  },
+  "Sakana AI": {
+    "asset": "img/logos/rosinality-sakana-ai.png",
+    "source": "https://sakana.ai/favicon.ico"
+  },
+  "Shanghai Artificial Intelligence Laboratory": {
+    "asset": "img/logos/rosinality-shanghai-ai.png",
+    "source": "https://www.shlab.org.cn/static/asset/img/share-logo.png"
+  },
+  "Shanghai Qi Zhi Institute": {
+    "asset": "img/logos/rosinality-qizhi.png",
+    "source": "https://www.sqz.ac.cn/Public/Uploads/uploadfile/images/20211102/qizhilogo1.svg"
+  },
+  "ShanghaiTech University": {
+    "asset": "img/logos/rosinality-shanghaitech.png",
+    "source": "https://www.shanghaitech.edu.cn/_upload/tpl/00/20/32/template32/images/favicon.ico"
+  },
+  "Soochow University": {
+    "asset": "img/logos/rosinality-soochow.png",
+    "source": "https://www.suda.edu.cn/favicon.ico"
+  },
+  "Southern University of Science and Technology": {
+    "asset": "img/logos/rosinality-sustech.png",
+    "source": "https://www.sustech.edu.cn/static/images/sustech-logo-en.png"
+  },
+  "Technical University of Munich": {
+    "asset": "img/logos/rosinality-tum.png",
+    "source": "https://www.tum.de/_assets/a92153751098915699a1afa17e77f864/vite-output/images/favicons/favicon-192x192.png"
+  },
+  "Technische Universität Darmstadt": {
+    "asset": "img/logos/rosinality-tu-darmstadt.png",
+    "source": "https://www.tu-darmstadt.de/media/resources/images_1/favicon_80x80.png"
+  },
+  "Technology Innovation Institute": {
+    "asset": "img/logos/rosinality-tii.png",
+    "source": "https://webfiles.tii.ae/static/tii-logo-dark.svg"
+  },
+  "The Hong Kong University of Science and Technology, Hong Kong, China": {
+    "asset": "img/logos/rosinality-hkust-main-campus.png",
+    "source": "https://hkust.edu.hk/themes/custom/hkust/favicon.ico"
+  },
+  "The University of Sydney": {
+    "asset": "img/logos/rosinality-sydney.png",
+    "source": "https://www.sydney.edu.au/etc.clientlibs/corporate-commons/clientlibs/foundation/resources/corporate-frontend/assets/img/favicon/favicon-96x96.png"
+  },
+  "The University of Texas at Austin": {
+    "asset": "img/logos/rosinality-ut-austin.png",
+    "source": "https://www.utexas.edu/android-chrome-192x192.png"
+  },
+  "Tianjin University": {
+    "asset": "img/logos/rosinality-tianjin.png",
+    "source": "https://www.tju.edu.cn/favicon.ico"
+  },
+  "Tohoku University": {
+    "asset": "img/logos/rosinality-tohoku.png",
+    "source": "https://www.tohoku.ac.jp/en/assets/icon/icon-192x192.png"
+  },
+  "University of Alberta": {
+    "asset": "img/logos/rosinality-alberta.png",
+    "source": "https://cdn.ualberta.ca/diversity/5.3.8.0/img/favicon.svg"
+  },
+  "University of California, Irvine": {
+    "asset": "img/logos/rosinality-uc-irvine.png",
+    "source": "https://uci.edu//_assets/img/branding/seal.svg"
+  },
+  "University of Edinburgh": {
+    "asset": "img/logos/rosinality-edinburgh.png",
+    "source": "https://www.ed.ac.uk/themes/upstream/wpp_theme/images/favicon.ico"
+  },
+  "University of Illinois Urbana-Champaign": {
+    "asset": "img/logos/rosinality-uiuc.png",
+    "source": "https://cdn.brand.illinois.edu/touch-icon-180x180.png"
+  },
+  "University of Lisbon": {
+    "asset": "img/logos/rosinality-lisbon.png",
+    "source": "https://www.ulisboa.pt/themes/custom/ulisboa/favicon.ico"
+  },
+  "University of Michigan": {
+    "asset": "img/logos/rosinality-michigan.png",
+    "source": "https://umich.edu/favicon.ico"
+  },
+  "University of Minnesota": {
+    "asset": "img/logos/rosinality-minnesota.png",
+    "source": "https://twin-cities.umn.edu/sites/twin-cities.umn.edu/files/block-m__gold-bg.png"
+  },
+  "University of Science and Technology of China": {
+    "asset": "img/logos/rosinality-ustc.png",
+    "source": "https://en.ustc.edu.cn/images/logo.ico"
+  },
+  "University of Southampton": {
+    "asset": "img/logos/rosinality-southampton.png",
+    "source": "https://www.southampton.ac.uk/favicon.ico"
+  },
+  "University of Technology Nuremberg": {
+    "asset": "img/logos/rosinality-utn.png",
+    "source": "https://www.utn.de/files/2022/07/cropped-UTN-Website-icon-512-192x192.png"
+  },
+  "University of Warsaw": {
+    "asset": "img/logos/rosinality-warsaw.png",
+    "source": "https://en.uw.edu.pl/wp-content/themes/uw/favicon.png"
+  },
+  "Université Paris Dauphine-PSL": {
+    "asset": "img/logos/rosinality-dauphine-psl.png",
+    "source": "https://static1.dauphine.psl.eu/_assets/4ad852879daddd0ddb4f19951dc58cb9/assets/img/logo/favicon.ico"
+  },
+  "Université Paris Sciences et Lettres": {
+    "asset": "img/logos/rosinality-psl.png",
+    "source": "https://www.psl.eu/app/themes/psl-uas/dist/images/logo.svg"
+  },
+  "Westlake University": {
+    "asset": "img/logos/rosinality-westlake.png",
+    "source": "https://en.westlake.edu.cn/favicon.ico"
+  },
+  "Xi'an Jiaotong University": {
+    "asset": "img/logos/rosinality-xjtu.png",
+    "source": "https://subsites.chinadaily.com.cn/xjtu/att/4759.files/i/logo.png"
+  },
+  "Xiaohongshu (Little Red Book)": {
+    "asset": "img/logos/rosinality-xiaohongshu.png",
+    "source": "https://www.rednote.com/favicon.ico"
+  },
+  "xLeaF Lab, The Hong Kong University of Science and Technology (Guangzhou)": {
+    "asset": "img/logos/hkust-gz.png",
+    "source": "https://github.com/zhoujun-ye/zhoujun-ye.github.io/blob/HEAD/images/universities/hkust-gz-seal.png"
+  },
+  "Yale University": {
+    "asset": "img/logos/rosinality-yale.png",
+    "source": "https://www.yale.edu/sites/all/themes/yale_blue/images/favicons/android-chrome-192x192.png"
+  },
+  "Yandex": {
+    "asset": "img/logos/rosinality-yandex.png",
+    "source": "https://yastatic.net/s3/home-static/_/7c/7ccfee6f1e81b14c5bef535d1ad7b7e0.png"
+  },
+  "Yonsei University": {
+    "asset": "img/logos/rosinality-yonsei.png",
+    "source": "https://cvlab.yonsei.ac.kr/images/logopic/logo_yonsei.png"
+  },
+  "Youtu-LLM Team": {
+    "asset": "img/logos/rosinality-youtu.png",
+    "source": "https://raw.githubusercontent.com/TencentCloudADP/youtu-tip/master/youtu-llm/assets/logo.svg"
+  },
+  "YuanLab.ai": {
+    "asset": "img/logos/rosinality-yuanlab.png",
+    "source": "https://raw.githubusercontent.com/Yuan-lab-LLM/Yuan3.0/main/docs/Yuan3.0-logo.png"
+  },
+  "Zhejiang University": {
+    "asset": "img/logos/rosinality-zhejiang.png",
+    "source": "https://www.intl.zju.edu.cn/themes/custom/bs/favicon.ico"
+  },
+  "École nationale des ponts et chaussées": {
+    "asset": "img/logos/rosinality-ponts.png",
+    "source": "https://ecoledesponts.fr/themes/project/favicon.ico"
+  },
+  "Nanyang Technological University": {
+    "asset": "img/logos/rosinality-ntu.png",
+    "source": "https://www.ntu.edu.sg/ResourcePackages/NTU/assets/images/favicon.png"
+  },
+  "Beijing University of Posts and Telecommunications": {
+    "asset": "img/logos/rosinality-bupt.png",
+    "source": "https://vi.bupt.edu.cn/images/A1-01.jpg"
+  }
+}

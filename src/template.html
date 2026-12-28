@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="David Heineman’s 2026 reading list">
+  <title>In Case You Missed It · David Heineman</title>
+  <script>
+    document.documentElement.classList.add("reading-loading");
+    setTimeout(() => document.documentElement.classList.remove("reading-loading"), 1500);
+  </script>
+  <link rel="icon" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz@8..60&amp;display=swap">
+  <link rel="stylesheet" href="css/reading.css">
+  <script src="js/reading.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to reading list</a>
+  <header class="site-header wrap">
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="https://davidheineman.com/">&larr; homepage</a>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    <header class="reading-hero">
+      <h1>In Case You Missed It</h1>
+      <time datetime="2026-12-31">December 31, 2026</time>
+      <p class="reading-intro" role="status">It's getting harder to keep up with new work. This page has <span id="reading-count"><!-- COUNT --></span> preprints, blogs and artifacts that I found helpful in 2026, in case you missed them!</p>
+    </header>
+    <div class="filter-panel" id="filters" hidden>
+      <div class="filter-buttons topics" role="group" aria-label="Filter by topic"><!-- TOPICS --></div>
+      <div class="filter-buttons modalities" role="group" aria-label="Filter by format or highlight">
+        <!-- MODALITIES --><button type="button" class="highlight-filter" aria-pressed="false">Highlighted papers only</button>
+      </div>
+    </div>
+    <p id="no-results" hidden>No entries match these filters.</p>
+    <!-- BLOGS -->
+    <!-- SECTIONS -->
+    <!-- DOWNLOAD -->
+  </main>
+  <div id="icon-tooltip" class="icon-tooltip" aria-hidden="true" hidden></div>
+  <div id="preview" class="preview" aria-hidden="true" hidden>
+    <div class="preview-frame">
+      <div class="preview-meta"><svg class="icon"><use></use></svg><span></span><span class="preview-host"></span></div>
+      <p class="preview-title"></p>
+      <div class="preview-footer">
+        <span class="preview-affiliations"></span>
+        <span class="preview-date"></span>
+        <img class="preview-institution" alt="" hidden>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
