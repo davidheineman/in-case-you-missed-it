@@ -1,11 +1,12 @@
 # /// script
-# dependencies = ["matplotlib>=3.10,<4"]
+# dependencies = ["matplotlib>=3.10,<4", "pillow"]
 # ///
 
 from collections import Counter
 from dataclasses import dataclass
 from html import unescape
 from html.parser import HTMLParser
+from io import BytesIO
 import json
 from pathlib import Path
 import re
@@ -21,11 +22,15 @@ from matplotlib.font_manager import FontProperties
 from matplotlib.offsetbox import AnnotationBbox, OffsetImage
 from matplotlib.patches import PathPatch, Rectangle
 from matplotlib.path import Path as PlotPath
+from PIL import Image
 
 
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / "public"
 FIGURES = PUBLIC / "img" / "figures"
+PNG_DPI = 300
+PNG_MAX_WIDTH = 7200
+PNG_MAX_BYTES = 3_000_000
 FONT_URL = "https://fonts.gstatic.com/s/sourceserif4/v15/vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjihdqrhw.ttf"
 TOPIC_BUTTON = re.compile(r'<button\b[^>]*\bdata-topic="([^"]+)"[^>]*>.*?<span>([^<]+)</span>\s*</button>', re.S)
 KINDS = {"encyclical": "Other", "lecture": "Other", "video": "Other", "repo": "GitHub Repo"}
@@ -245,12 +250,29 @@ def plot(artifacts, output, colors, logos, topics, font, total_label):
                 bbox={"facecolor": "white", "alpha": 0.88, "edgecolor": "none",
                       "boxstyle": f"round,pad={pad},rounding_size={radius}"},
             )
+    save_png(fig, output)
+    plt.close(fig)
+
+
+def save_png(fig, output):
+    # Cap the raster width while keeping the 300 dpi print resolution.
+    fig.set_dpi(min(PNG_DPI, PNG_MAX_WIDTH / fig.get_figwidth()))
     fig.canvas.draw()
     renderer = fig.canvas.get_renderer()
-    boxes = [text.get_bbox_patch().get_window_extent(renderer) for text in ax.texts]
+    boxes = [text.get_bbox_patch().get_window_extent(renderer) for text in fig.axes[0].texts]
     assert all(0 <= box.x0 < box.x1 <= fig.bbox.width and 0 <= box.y0 < box.y1 <= fig.bbox.height for box in boxes)
-    fig.savefig(output, dpi=300, facecolor="white")
-    plt.close(fig)
+
+    while True:
+        size = fig.canvas.get_width_height()
+        rgba = Image.frombuffer("RGBA", size, fig.canvas.buffer_rgba(), "raw", "RGBA", 0, 1)
+        image = rgba.convert("RGB")
+        with BytesIO() as png:
+            image.save(png, format="PNG", dpi=(PNG_DPI, PNG_DPI))
+            if png.tell() <= PNG_MAX_BYTES:
+                output.write_bytes(png.getbuffer())
+                return
+        fig.set_dpi(fig.dpi * 0.85)
+        fig.canvas.draw()
 
 
 def main(page="index.html"):
