@@ -5,7 +5,7 @@
 500+ artifacts I found helpful in 2026, with annotations.
 
 <p align="center">
-  <img src="public/img/figures/reading-sankey-all.png" width="500" align="middle" alt="">
+  <img src="public/img/figures/reading-sankey.png" width="500" align="middle" alt="">
 </p>
 
 ```sh
