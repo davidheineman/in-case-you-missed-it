@@ -71,7 +71,7 @@ h2 { font-size: 1.25rem; letter-spacing: -.02em; }
 h3 { font-size: 1rem; }
 .entries { list-style: none; margin: 0; padding: 0; }
 .entry {
-  display: grid; grid-template-columns: 55px minmax(0, 1fr); gap: 9px;
+  display: grid; grid-template-columns: 36px minmax(0, 1fr); column-gap: 4px;
   align-items: start; padding-block: 5px 6px;
 }
 .entry-pick {
@@ -131,10 +131,13 @@ h3 { font-size: 1rem; }
 .mark-row { gap: 2px; }
 .mark-row:empty { display: none; }
 .mark-details { display: flex; align-items: center; }
-.mark-topics { display: grid; grid-template-columns: repeat(2, 13px); place-items: center; }
+.mark-topics { display: flex; flex-wrap: wrap; align-items: center; }
 .kind, .topic-mark, .affiliation-mark { display: inline-flex; }
 .marks .icon, .institution { width: 13px; height: 13px; }
 .mark-topics .icon { width: 12px; height: 12px; }
+.mark-topics:has(> :nth-child(3)) { column-gap: 0.5px; }
+.mark-topics:has(> :nth-child(3)) .icon { width: 11px; height: 11px; }
+.mark-topics:has(> :nth-child(4)) .icon { width: 8.5px; height: 8.5px; }
 .institution { object-fit: contain; }
 
 .icon-tooltip {
@@ -164,7 +167,9 @@ h3 { font-size: 1rem; }
 @media (max-width: 540px) {
   .wrap { width: calc(100% - 40px); }
   .site-header { min-height: 72px; padding-block: 14px; }
-  .entry { grid-template-columns: 46px minmax(0, 1fr); gap: 7px; }
+  .entry { grid-template-columns: 28px minmax(0, 1fr); column-gap: 3px; }
   .mark-topics .icon { width: 10px; height: 10px; }
+  .mark-topics:has(> :nth-child(3)) .icon { width: 9px; height: 9px; }
+  .mark-topics:has(> :nth-child(4)) .icon { width: 6.5px; height: 6.5px; }
   .entry-heading { --date-width: 29px; column-gap: 7px; }
 }
