@@ -86,9 +86,13 @@ main { padding: 8px 0 64px; }
 .reading-toc li:has([aria-current])::before { background: var(--green); scale: 1.5; }
 #published > .month, #came-back-to { scroll-margin-top: 24px; }
 
+@media (width < 1060px) {
+  .reading-toc { display: none; }
+}
+
 @media (min-width: 1060px) {
   .reading-content:has(> .reading-toc:not([hidden])) { display: flow-root; margin-top: 22px; }
-  .reading-toc { position: absolute; inset: 3px calc(100% + 8px) 0 auto; width: 104px; margin: 0; }
+  .reading-toc { position: absolute; inset: 42px calc(100% + 8px) 0 auto; width: 104px; margin: 0; }
   .reading-toc nav { position: sticky; top: 32px; max-height: calc(100vh - 64px); overflow-y: auto; }
   .reading-toc ol { position: relative; display: grid; }
   .reading-toc ol:has(li:not([hidden]) ~ li:not([hidden]))::before {
@@ -170,7 +174,7 @@ h3 { font-size: 1rem; }
 .reading-note blockquote { margin-inline: 0; border-inline-start: 2px solid var(--rule); padding-inline-start: 0.75em; }
 .reading-note pre { white-space: pre-wrap; }
 .reading-note .math.block { overflow-x: auto; margin-block: 0.35em; }
-.marks { display: grid; gap: 3px; padding-top: 4px; color: var(--green); }
+.marks { display: grid; gap: 3px; padding-top: 5px; color: var(--green); }
 .mark-row { gap: 2px; }
 .mark-row:empty { display: none; }
 .mark-details { display: flex; align-items: center; }
