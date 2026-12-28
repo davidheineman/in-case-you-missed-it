@@ -71,10 +71,6 @@ main { padding: 8px 0 64px; }
   margin-bottom: 22px; color: #73736f;
   font: 12px/1.35 var(--sans); font-variant-numeric: tabular-nums;
 }
-.reading-toc.is-before-months { visibility: hidden; opacity: 0; }
-@media (prefers-reduced-motion: no-preference) {
-  .reading-toc { transition: opacity 220ms ease-out; }
-}
 .reading-toc ol {
   --toc-dot-center: calc(.56em + 2px);
   display: flex; flex-wrap: wrap; gap: 3px 14px; margin: 0; padding: 0; list-style: none;

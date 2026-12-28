@@ -35,13 +35,9 @@ function scheduleContentsPosition() {
   tocFrame = requestAnimationFrame(() => {
     tocFrame = 0;
     const first = visibleTocLinks[0];
-    const firstTop = first?.target.getBoundingClientRect().top ?? Infinity;
     const sidebar = getComputedStyle(toc).position === "absolute";
-    const reachedContents = window.scrollY > 0 && (sidebar
-      ? firstTop <= tocScrollOffset
-      : toc.getBoundingClientRect().top < window.innerHeight);
     let currentIndex = 0;
-    let currentTop = firstTop;
+    let currentTop = first?.target.getBoundingClientRect().top ?? Infinity;
     let nextTop;
     for (let i = 1; i < visibleTocLinks.length; i++) {
       const top = visibleTocLinks[i].target.getBoundingClientRect().top;
@@ -52,7 +48,6 @@ function scheduleContentsPosition() {
       currentIndex = i;
       currentTop = top;
     }
-    toc.classList.toggle("is-before-months", !reachedContents);
     if (sidebar && visibleTocLinks.length > 1) {
       const fraction = nextTop && currentTop < tocScrollOffset
         ? (tocScrollOffset - currentTop) / (nextTop - currentTop) : 0;
@@ -79,7 +74,6 @@ function updateContents() {
 }
 
 if (toc) {
-  toc.classList.add("is-before-months");
   for (const {link, target} of tocLinks) {
     if (!target) continue;
     link.addEventListener("click", (event) => {

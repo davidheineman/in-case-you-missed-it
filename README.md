@@ -8,6 +8,8 @@
   <img src="public/img/figures/reading-sankey.png" width="500" align="middle" alt="">
 </p>
 
+**setup**
+
 ```sh
 # run development site
 uv run --no-project python -m http.server 8876 --bind 127.0.0.1 --directory public
