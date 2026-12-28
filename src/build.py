@@ -1,5 +1,5 @@
 import argparse
-from calendar import month_name
+from calendar import month_abbr, month_name
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
@@ -575,6 +575,18 @@ def list_items(items, month_year=False):
     return '<ul class="entries">\n' + "\n".join(row(item, month_year) for item in items) + '\n</ul>'
 
 
+def month_groups(items):
+    ordered = sorted(items, key=lambda item: item.get("date", ""), reverse=True)
+    return groupby(ordered, key=lambda item: item.get("date", "")[:7])
+
+
+def month_label(date, include_year=False):
+    if len(date) != 7:
+        return date or "Undated"
+    label = month_name[int(date[5:])]
+    return f"{label} {date[:4]}" if include_year else label
+
+
 def section(id_, title, items, by_date=True):
     if not items:
         return ""
@@ -584,14 +596,8 @@ def section(id_, title, items, by_date=True):
                     'more resources I discovered or found helpful to revisit</p>\n')
     sections = []
     if by_date:
-        ordered = sorted(items, key=lambda item: item.get("date", ""), reverse=True)
-        for date, month_items in groupby(ordered, key=lambda item: item.get("date", "")[:7]):
-            if len(date) == 7:
-                label = month_name[int(date[5:])]
-                if id_ != "published":
-                    label = f"{label} {date[:4]}"
-            else:
-                label = date or "Undated"
+        for date, month_items in month_groups(items):
+            label = month_label(date, include_year=id_ != "published")
             level = 3 if title else 2
             sections.append(f'<section class="month" id="{id_}-{date or "undated"}">\n'
                             f'<h{level}>{label}</h{level}>\n{list_items(month_items)}\n</section>')
@@ -603,6 +609,24 @@ def section(id_, title, items, by_date=True):
         f'<section id="{id_}" class="collection" {label}>\n'
         + heading + "\n".join(sections) + "\n</section>"
     )
+
+
+def contents(current, revisited):
+    links = []
+    for date, _ in month_groups(current):
+        if len(date) == 7:
+            month = escape(month_abbr[int(date[5:])])
+            label = f'<span class="toc-month">{month}</span> &#39;{date[2:4]}'
+        else:
+            label = escape(month_label(date))
+        links.append(f'<li><a href="#published-{date or "undated"}">{label}</a></li>')
+    if revisited:
+        links.append('<li><a href="#came-back-to">more</a></li>')
+    if not links:
+        return ""
+    items = "\n".join(links)
+    return ('<aside class="reading-toc"><nav aria-label="Table of contents">\n'
+            f'<ol>\n{items}\n</ol></nav></aside>')
 
 
 def blog_panels(items):
@@ -688,14 +712,18 @@ def render(items, template=None, revisited_title="Reads I came back to"):
         section("published", "", groups["current"]),
         section("came-back-to", revisited_title, groups["revisited"], by_date=False),
     ]
-    download = ""
+    download = filter_reveal = toc = ""
     if template is None:
         template = (SOURCE / "template.html").read_text()
         download = (f'<footer class="reading-intro reading-download">'
                     f'<a href="{MARKDOWN_EXPORT}" download>download this list</a></footer>')
+        filter_reveal = ('<button type="button" class="filter-reveal" aria-controls="filters" hidden>'
+                         '<span aria-hidden="true">[+]</span> filters</button>')
+        toc = contents(groups["current"], groups["revisited"])
     reading_count = len(groups["current"]) + len(groups["revisited"])
     for placeholder, value in {"TOPICS": "".join(topic_buttons), "MODALITIES": modality_filters, "BLOGS": blog_panels(groups["blogs"]),
-                               "SECTIONS": "\n".join(sections), "COUNT": str(reading_count), "DOWNLOAD": download}.items():
+                               "SECTIONS": "\n".join(sections), "COUNT": str(reading_count), "DOWNLOAD": download,
+                               "FILTER_REVEAL": filter_reveal, "CONTENTS": toc}.items():
         template = template.replace(f"<!-- {placeholder} -->", value)
     return template
 

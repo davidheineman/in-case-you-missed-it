@@ -21,6 +21,82 @@ const sections = [...document.querySelectorAll(".collection:not(#blogs)")].map((
   })),
 }));
 
+const toc = document.querySelector(".reading-toc");
+const tocLinks = toc ? [...toc.querySelectorAll("a")].map((link) => ({
+  link, target: document.getElementById(link.hash.slice(1)),
+})) : [];
+let visibleTocLinks = [];
+let activeTocLink;
+let tocFrame = 0;
+const tocScrollOffset = 96;
+
+function scheduleContentsPosition() {
+  if (!toc || tocFrame) return;
+  tocFrame = requestAnimationFrame(() => {
+    tocFrame = 0;
+    const first = visibleTocLinks[0];
+    const firstTop = first?.target.getBoundingClientRect().top ?? Infinity;
+    const sidebar = getComputedStyle(toc).position === "absolute";
+    const reachedContents = window.scrollY > 0 && (sidebar
+      ? firstTop <= tocScrollOffset
+      : toc.getBoundingClientRect().top < window.innerHeight);
+    let currentIndex = 0;
+    let currentTop = firstTop;
+    let nextTop;
+    for (let i = 1; i < visibleTocLinks.length; i++) {
+      const top = visibleTocLinks[i].target.getBoundingClientRect().top;
+      if (top > tocScrollOffset) {
+        nextTop = top;
+        break;
+      }
+      currentIndex = i;
+      currentTop = top;
+    }
+    toc.classList.toggle("is-before-months", !reachedContents);
+    if (sidebar && visibleTocLinks.length > 1) {
+      const fraction = nextTop && currentTop < tocScrollOffset
+        ? (tocScrollOffset - currentTop) / (nextTop - currentTop) : 0;
+      const progress = (currentIndex + fraction) / (visibleTocLinks.length - 1);
+      toc.style.setProperty("--toc-progress", `${(100 * progress).toFixed(2)}%`);
+    }
+    const current = visibleTocLinks[currentIndex]?.link;
+    if (current === activeTocLink) return;
+    activeTocLink?.removeAttribute("aria-current");
+    current?.setAttribute("aria-current", "location");
+    activeTocLink = current;
+  });
+}
+
+function updateContents() {
+  if (!toc) return;
+  visibleTocLinks = tocLinks.filter(({link, target}) => {
+    const visible = target && !target.closest("[hidden]");
+    link.parentElement.hidden = !visible;
+    return visible;
+  });
+  toc.hidden = !visibleTocLinks.length;
+  scheduleContentsPosition();
+}
+
+if (toc) {
+  toc.classList.add("is-before-months");
+  for (const {link, target} of tocLinks) {
+    if (!target) continue;
+    link.addEventListener("click", (event) => {
+      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      if (event.detail === 0) {
+        const heading = target.querySelector("h2") ?? target;
+        heading.tabIndex = -1;
+        heading.focus({preventScroll: true});
+      }
+      target.scrollIntoView();
+    });
+  }
+  window.addEventListener("scroll", scheduleContentsPosition, {passive: true});
+  window.addEventListener("resize", scheduleContentsPosition);
+}
+
 for (const middle of document.querySelectorAll(".author-middle")) {
   const before = middle.previousElementSibling;
   const after = middle.nextElementSibling;
@@ -169,12 +245,23 @@ function update() {
   noResults.hidden = count !== 0 || (!selectedTopic && !highlightedOnly && showBlogs && blogCount > 0);
   const visibleCount = String(count);
   if (readingCount.textContent !== visibleCount) readingCount.textContent = visibleCount;
+  updateContents();
   hidePreview();
   hideTooltip();
   scheduleNotePreviews();
 }
 
-panel.hidden = false;
+const filterReveal = document.querySelector(".filter-reveal");
+if (filterReveal) {
+  filterReveal.hidden = false;
+  filterReveal.addEventListener("click", () => {
+    panel.hidden = false;
+    filterReveal.hidden = true;
+    panel.querySelector("button").focus({preventScroll: true});
+  }, {once: true});
+} else {
+  panel.hidden = false;
+}
 for (const button of topics) {
   button.addEventListener("click", () => {
     const activate = button.getAttribute("aria-pressed") !== "true";

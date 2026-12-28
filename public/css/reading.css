@@ -20,6 +20,7 @@
 body { margin: 0; background: #fff; color: var(--ink); font: 15px/1.5 var(--sans); }
 .reading-loading body { visibility: hidden; }
 @media (prefers-reduced-motion: no-preference) {
+  html:has(.reading-toc) { scroll-behavior: smooth; }
   .reading-ready body { animation: reading-fade-in 140ms ease-out both; }
   @keyframes reading-fade-in { from { opacity: 0; } to { opacity: 1; } }
 }
@@ -38,14 +39,21 @@ button, select, summary { cursor: pointer; }
 
 .site-header { min-height: 96px; padding-block: 24px; font-weight: 500; }
 .site-nav a, .entry-link { text-decoration-line: none; }
-.site-nav a:is(:hover, :focus-visible), .entry-link:is(:hover, :focus-visible) { text-decoration-line: underline; }
+.site-nav a:is(:hover, :focus-visible), .entry-link:is(:hover, :focus-visible),
+.filter-reveal:is(:hover, :focus-visible) { text-decoration-line: underline; }
 main { padding: 8px 0 64px; }
 .reading-hero { padding-bottom: 12px; }
 .reading-hero h1 { margin: 0; color: #000; font-size: 31px; line-height: 1.2; letter-spacing: -.015em; font-weight: 400; }
-.reading-hero time { display: block; margin-top: 16px; color: #73736f; font-size: 13px; letter-spacing: .04em; line-height: 1.4; }
+.reading-hero time, .filter-reveal { color: #73736f; font-size: 13px; line-height: 1.4; }
+.reading-hero time { display: block; margin-top: 6px; letter-spacing: .04em; }
 .reading-intro { margin: 4px 0 0; color: var(--muted); font: 400 15px/1.5 var(--serif); }
+.reading-hero time + .reading-intro { margin-top: 14px; }
 .reading-download { margin-block-start: 24px; text-align: left; }
 
+.filter-reveal {
+  display: block; margin: 0 0 14px; padding: 0; border: 0; background: none;
+  text-decoration-color: var(--green); text-underline-offset: .19em;
+}
 .filter-panel { margin-bottom: 26px; }
 .filter-buttons { display: flex; flex-wrap: wrap; gap: 6px; }
 .modalities { margin-top: 14px; }
@@ -58,9 +66,48 @@ main { padding: 8px 0 64px; }
 .filter-buttons button[aria-pressed="true"] { background: var(--green); color: white; }
 #no-results { color: var(--muted); }
 
+.reading-content { position: relative; }
+.reading-toc {
+  margin-bottom: 22px; color: #73736f;
+  font: 12px/1.35 var(--sans); font-variant-numeric: tabular-nums;
+}
+.reading-toc.is-before-months { visibility: hidden; opacity: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .reading-toc { transition: opacity 220ms ease-out; }
+}
+.reading-toc ol {
+  --toc-dot-center: calc(.56em + 2px);
+  display: flex; flex-wrap: wrap; gap: 3px 14px; margin: 0; padding: 0; list-style: none;
+}
+.reading-toc li { position: relative; padding-left: 13px; }
+.reading-toc li::before {
+  content: ""; position: absolute; z-index: 1; top: calc(var(--toc-dot-center) - 2px); left: 2px;
+  width: 4px; height: 4px; border-radius: 50%; background: #c2c1bb;
+}
+.reading-toc a { text-decoration: none; }
+.toc-month { display: inline-block; min-width: 2.25em; }
+.reading-toc a:is(:hover, :focus-visible, [aria-current]) { color: var(--muted); }
+.reading-toc li:has([aria-current])::before { background: var(--green); scale: 1.5; }
+#published > .month, #came-back-to { scroll-margin-top: 24px; }
+
+@media (min-width: 1060px) {
+  .reading-content:has(> .reading-toc:not([hidden])) { display: flow-root; margin-top: 22px; }
+  .reading-toc { position: absolute; inset: 3px calc(100% + 8px) 0 auto; width: 104px; margin: 0; }
+  .reading-toc nav { position: sticky; top: 32px; max-height: calc(100vh - 64px); overflow-y: auto; }
+  .reading-toc ol { position: relative; display: grid; }
+  .reading-toc ol:has(li:not([hidden]) ~ li:not([hidden]))::before {
+    content: ""; position: absolute; left: 3.5px; width: 1px;
+    inset-block: var(--toc-dot-center) calc(1lh - var(--toc-dot-center));
+    background: linear-gradient(to bottom, var(--green) var(--toc-progress, 0%), var(--rule) var(--toc-progress, 0%));
+  }
+  .reading-toc li:has(~ li > [aria-current])::before { background: var(--green); }
+  .reading-toc ~ #published > .month:nth-child(1 of :not([hidden])),
+  .reading-toc ~ #published[hidden] + #came-back-to { margin-top: 0; }
+}
+
 .collection + .collection { margin-top: 48px; }
 #blogs + .collection { margin-top: 0; }
-#blogs:not([hidden]) + .collection { margin-top: 26px; }
+#blogs:not([hidden]) + :is(.collection, .reading-content) { margin-top: 26px; }
 .blog-panels { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0; padding: 0; font-family: var(--serif); }
 .blog-panels .entry { display: block; min-width: 0; padding: 0; }
 .month { margin-top: 22px; }
