@@ -1141,7 +1141,7 @@ Cool! Estimated papers cost a median $8.9K and max $2.2M for replication (just t
 ### [marcelroed/gigatoken](https://github.com/marcelroed/gigatoken)
 07/20/26 -- Marcel Rød
 
-100x faster tokenization. Yes, actually.
+100x faster tokenization.
 
 ### [There is no free benchmark: An institutional view of legal AI benchmarking](https://www.pnas.org/doi/10.1073/pnas.2509757122)
 07/20/26 -- Neel Guha, Andy K. Zhang, Christine Tsang, Christopher D. Manning, Julian Nyarko, Daniel E. Ho

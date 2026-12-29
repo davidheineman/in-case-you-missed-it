@@ -660,8 +660,8 @@
     "markdown": "Took a dataset of 200hr of fMRI scans of people watching Friends and 4 movies. First Brain Decoder to use all modalities: V-JEPA 2.1+CLIP for video, CLAP for sound, Muse Glimmer for text. Also built new evals for the *essence* of outputs (i.e. *if the scene had a couch, did the model generate a couch?*). The decoder model generated 30s clips at a time. *One impression: it felt like the multimodal design was odd? Could they have just fine-tuned a natively multimodal open model to do this?*"
   },
   "https://github.com/marcelroed/gigatoken": {
-    "html": "<p>100x faster tokenization. Yes, actually.</p>",
-    "markdown": "100x faster tokenization. Yes, actually."
+    "html": "<p>100x faster tokenization.</p>",
+    "markdown": "100x faster tokenization."
   },
   "https://heiner.ai/blog/2020/09/08/more-linear-regression-capm.html": {
     "html": "<p>Another nice break from the usual programming.</p>",
